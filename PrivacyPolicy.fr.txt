@@ -1,0 +1,64 @@
+Politique de confidentialité de ChromArcade
+
+Dernière mise à jour : 4 décembre 2026
+
+Contact pour la confidentialité et l’assistance: nicodextudio@gmail.com
+
+1. Responsable du traitement
+
+ChromArcade est exploité par Nicolas Dechavanne, développeur indépendant établi en France et responsable des données personnelles que nous traitons. Cette politique couvre ChromArcade, ColorSpot, ColorBlend, ColorSweep et les échanges avec l’assistance. Les pratiques décrites sont identiques dans toutes les langues ; les droits prévus par la législation locale restent applicables. Contact : nicodextudio@gmail.com.
+
+2. Données de jeu sur votre appareil
+
+Aucun compte n’est nécessaire. Les jeux fonctionnent localement. ColorSpot et ColorBlend enregistrent les meilleurs scores et records dans l’espace de stockage de l’application ; ColorSweep conserve la partie en cours en mémoire. Nous n’exploitons pas de serveur recevant vos scores. Le mode à deux joueurs utilise un seul appareil ; il n’existe ni jeu multijoueur en ligne ni synchronisation de comptes. Les sauvegardes Apple peuvent inclure les données locales de l’application selon vos réglages.
+
+3. Publicité et choix de confidentialité
+
+Lorsque la publicité est activée, les écrans d’accueil utilisent Google AdMob et la plateforme Google User Messaging Platform pour les choix de confidentialité applicables. Nos requêtes demandent explicitement des publicités non personnalisées, sans ciblage fondé sur les centres d’intérêt. Cela ne signifie pas qu’aucune donnée personnelle n’est traitée : le SDK traite des informations de réseau et d’adresse IP, des identifiants d’appareil ou d’application, les impressions et interactions publicitaires, ainsi que des données de diagnostic et de performance pour diffuser les publicités, limiter leur fréquence, mesurer leur efficacité et prévenir la fraude. L’adresse IP peut révéler une localisation approximative. Le traitement exact dépend de votre région, de vos autorisations et de vos choix.
+
+Nous ne demandons ni l’autorisation App Tracking Transparency d’Apple ni l’accès à votre position précise, à vos contacts, photos, caméra ou microphone. La publicité non personnalisée peut néanmoins nécessiter un consentement pour les identifiants ou le stockage. Les messages et contrôles de confidentialité applicables encadrent les requêtes publicitaires. Lorsqu’il est disponible, ouvrez « Privacy choices » depuis un écran d’accueil pour consulter ou retirer votre consentement. Les jeux restent accessibles si aucune publicité ne peut être affichée ; le retrait ne remet pas en cause les traitements antérieurs licites.
+
+4. Informations transmises à l’assistance
+
+Si vous écrivez à nicodextudio@gmail.com, nous recevons votre adresse d’expéditeur, votre message et les pièces jointes que vous fournissez. Nous les utilisons pour répondre et examiner votre problème. Gmail prend en charge ces échanges conformément aux conditions applicables de Google. La transmission est facultative, mais des informations insuffisantes peuvent nous empêcher de répondre ou de résoudre le problème. Évitez les mots de passe et les informations sensibles inutiles.
+
+5. Finalités et bases légales
+
+Pour les informations sous notre responsabilité, nous nous fondons sur notre intérêt légitime à répondre aux demandes d’assistance et à résoudre les problèmes, sous réserve de vos droits ; sur nos obligations légales pour les registres et demandes d’exercice des droits ; et sur le consentement lorsqu’il est requis pour la publicité ou l’accès au stockage de l’appareil. Le consentement publicitaire ne conditionne pas l’accès aux jeux. Nous n’utilisons pas les échanges d’assistance à des fins commerciales ni pour prendre des décisions entièrement automatisées produisant des effets juridiques ou comparables significatifs. Tout usage supplémentaire nécessite une base légale appropriée et une information mise à jour.
+
+6. Destinataires et traitements internationaux
+
+Google traite les informations publicitaires et de consentement ; les partenaires publicitaires éventuellement utilisés sont identifiés dans les contrôles de confidentialité applicables. Google Gmail traite les courriels d’assistance. Des informations peuvent également être communiquées lorsque la loi l’impose ou pour la défense nécessaire de droits en justice. Nous ne publions ni vos messages d’assistance ni vos records de jeu.
+
+Les prestataires peuvent traiter des informations hors de France ou de votre pays, notamment aux États-Unis. Les informations de Google sur la confidentialité et les transferts figurent dans les liens ci-dessous. Le cas échéant, les transferts internationaux nécessitent un mécanisme autorisé, comme une décision d’adéquation applicable ou des garanties contractuelles, ainsi que les informations ou consentements locaux supplémentaires requis. Contactez-nous pour connaître les destinataires, destinations et garanties concernant votre demande et les modalités d’obtention des copies disponibles.
+
+7. Durées de conservation
+
+Les échanges d’assistance ordinaires sont conservés au maximum 12 mois après la résolution du problème, puis supprimés. Certains documents peuvent être conservés plus longtemps si des obligations légales ou un contentieux le nécessitent, avec un accès restreint. Un registre minimal des demandes relatives à la confidentialité et des réponses est conservé pendant au moins 24 mois lorsque la législation applicable l’exige ; cela n’impose pas automatiquement de conserver toute la conversation.
+
+Les scores locaux restent enregistrés jusqu’à la suppression des données de l’application. La désinstallation supprime les données de cette installation ; les sauvegardes Apple peuvent les restaurer. Les données publicitaires et de consentement ont leurs propres durées, déterminées selon les prestataires et les finalités ; la durée applicable à l’assistance ne leur est pas étendue. Les sauvegardes des prestataires suivent leurs calendriers de suppression. Désinstaller l’application n’efface pas à lui seul les données déjà détenues par les prestataires.
+
+8. Exercer vos droits
+
+Écrivez à nicodextudio@gmail.com pour demander l’accès, la rectification, l’effacement, une copie portable, la limitation, l’opposition, le retrait du consentement, les choix publicitaires ou pour formuler une réclamation. Ces droits dépendent de la loi applicable et peuvent comporter des exceptions. Nous ne demandons que les informations proportionnées nécessaires à la vérification de l’identité et du mandat, et répondons dans les délais applicables. Les demandes sont normalement gratuites ; toute exception légale sera expliquée. Un mandataire autorisé peut agir lorsque la loi le permet. Vous pouvez contester un refus lorsqu’un recours est prévu. Nous ne vous discriminons pas pour l’exercice de droits protégés. Nous vous aidons à identifier le prestataire responsable si nécessaire.
+
+9. Informations régionales
+
+EEE, Royaume-Uni et Suisse : les droits applicables comprennent l’accès, la rectification, l’effacement, la limitation, la portabilité, l’opposition et le retrait du consentement. Vous pouvez saisir l’autorité compétente ; en France, il s’agit de la CNIL.
+
+États-Unis : lorsque les lois étatiques nous sont applicables, les droits peuvent comprendre l’information et l’accès, la rectification, l’effacement, la portabilité et le refus de la vente, du partage ou de la publicité ciblée. Les transmissions liées à la publicité non personnalisée peuvent néanmoins relever de définitions réglementées. Utilisez les contrôles de confidentialité ou contactez-nous ; les droits de représentation et de recours s’appliquent lorsque la loi les prévoit.
+
+Canada et Brésil : les droits applicables peuvent comprendre l’accès, la rectification, l’effacement, l’information sur le partage, le retrait du consentement et, selon la loi, la portabilité ou le réexamen de décisions automatisées. Vous pouvez saisir l’autorité compétente.
+
+Autres pays : les droits locaux et protections obligatoires restent applicables. Une traduction ne modifie pas vos droits légaux et n’autorise pas un traitement interdit localement.
+
+10. Mineurs, modifications et contact
+
+ChromArcade s’adresse au grand public et ne vise pas spécifiquement les enfants. Cette description ne supprime pas les protections légales des mineurs. Si vous pensez que des données d’un enfant nous ont été transmises, contactez nicodextudio@gmail.com afin que nous puissions examiner la situation et y donner suite. Nous actualisons cette politique lorsque nos pratiques changent et fournissons une information supplémentaire ou recueillons un nouveau consentement lorsque cela est requis. La date ci-dessus identifie cette version.
+
+Informations des prestataires et autorité française de contrôle
+
+Google Privacy: https://policies.google.com/privacy
+Google Partners: https://policies.google.com/technologies/partner-sites
+Google International Transfers: https://policies.google.com/privacy/frameworks
+CNIL: https://www.cnil.fr/

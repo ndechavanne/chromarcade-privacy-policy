@@ -1,0 +1,64 @@
+Datenschutzerklärung für ChromArcade
+
+Stand: 4. Dezember 2026
+
+Kontakt für Datenschutz und Support: nicodextudio@gmail.com
+
+1. Verantwortlicher
+
+ChromArcade wird von Nicolas Dechavanne, einem selbstständigen Entwickler mit Sitz in Frankreich, betrieben. Er ist für die von uns verarbeiteten personenbezogenen Daten verantwortlich. Diese Erklärung gilt für ChromArcade, ColorSpot, ColorBlend, ColorSweep und Support-Kommunikation. Die beschriebenen Verfahren sind in allen Sprachen gleich; örtliche gesetzliche Rechte bleiben bestehen. Kontakt: nicodextudio@gmail.com.
+
+2. Spieldaten auf Ihrem Gerät
+
+Ein Konto ist nicht erforderlich. Die Spiele laufen lokal. ColorSpot und ColorBlend speichern Bestleistungen und Rekorde im Gerätespeicher der App; ColorSweep hält die laufende Partie im Arbeitsspeicher. Wir betreiben keinen Server, der Ihre Spielstände empfängt. Zwei Personen spielen auf einem Gerät; Online-Mehrspieler und Kontosynchronisierung sind nicht vorhanden. Apple-Gerätesicherungen können je nach Ihren Einstellungen lokale App-Daten enthalten.
+
+3. Werbung und Ihre Auswahlmöglichkeiten
+
+Wenn Werbung aktiviert ist, verwenden die Startbildschirme Google AdMob und die Google User Messaging Platform für die jeweils erforderlichen Datenschutzentscheidungen. Unsere Anfragen verlangen ausdrücklich nicht personalisierte Anzeigen ohne interessenbezogene Ausrichtung. Das bedeutet nicht, dass keine personenbezogenen Daten verarbeitet werden: Das SDK verarbeitet Netzwerk-/IP-Informationen, Geräte- oder App-Kennungen, Anzeigenaufrufe und Interaktionen sowie Diagnose- und Leistungsdaten für Auslieferung, Häufigkeitsbegrenzung, Messung und Betrugsprävention. IP-Daten können einen ungefähren Standort erkennen lassen. Die konkrete Verarbeitung hängt von Region, Berechtigungen und Ihren Entscheidungen ab.
+
+Wir verlangen weder Apples App-Tracking-Transparency-Erlaubnis noch Zugriff auf genauen Standort, Kontakte, Fotos, Kamera oder Mikrofon. Auch nicht personalisierte Werbung kann eine Einwilligung für Kennungen oder Speicherzugriffe erfordern. Die geltenden Datenschutzhinweise und Auswahlmöglichkeiten steuern Anzeigenanfragen. Öffnen Sie, soweit verfügbar, „Privacy choices“ auf einem Startbildschirm, um Ihre Einwilligung zu prüfen oder zu widerrufen. Ohne Werbung bleiben die Spiele nutzbar; ein Widerruf berührt frühere rechtmäßige Verarbeitung nicht.
+
+4. Support-Daten
+
+Wenn Sie nicodextudio@gmail.com eine E-Mail senden, erhalten wir Ihre Absenderadresse, Nachricht und freiwillig beigefügte Anhänge. Wir verwenden diese Angaben zur Antwort und Fehleruntersuchung. Gmail verarbeitet die Kommunikation nach den geltenden Google-Bedingungen. Angaben sind freiwillig; ohne ausreichende Informationen können wir möglicherweise nicht antworten oder das Problem lösen. Senden Sie keine Passwörter oder unnötigen sensiblen Daten.
+
+5. Zwecke und Rechtsgrundlagen
+
+Bei Daten in unserer Verantwortung stützen wir uns auf unser berechtigtes Interesse, Support-Anfragen zu beantworten und Probleme zu beheben, unter Wahrung Ihrer Rechte; auf gesetzliche Pflichten für erforderliche Nachweise und Betroffenenanfragen; sowie auf Einwilligung, soweit sie für Werbung oder Gerätespeicherung/-zugriff erforderlich ist. Werbeeinwilligung ist keine Spielvoraussetzung. Support-Nachrichten verwenden wir weder für Marketing noch für ausschließlich automatisierte Entscheidungen mit rechtlicher oder ähnlich erheblicher Wirkung. Weitere Nutzungen erfordern eine passende Rechtsgrundlage und aktualisierte Information.
+
+6. Empfänger und internationale Verarbeitung
+
+Google verarbeitet Werbe- und Einwilligungsinformationen. Gegebenenfalls eingesetzte Werbepartner werden in den geltenden Datenschutzauswahlmöglichkeiten genannt. Google Gmail verarbeitet Support-E-Mails. Daten können außerdem bei gesetzlicher Verpflichtung oder zur notwendigen Rechtsverfolgung weitergegeben werden. Wir veröffentlichen weder Support-Nachrichten noch Spielrekorde.
+
+Anbieter können Daten außerhalb Frankreichs oder Ihres Landes, auch in den USA, verarbeiten. Googles Informationen zu Datenschutz und Übermittlungen sind unten verlinkt. Soweit anwendbar, benötigen internationale Übermittlungen einen zulässigen Mechanismus, etwa einen einschlägigen Angemessenheitsbeschluss oder vertragliche Garantien, sowie zusätzliche örtlich vorgeschriebene Informationen oder Einwilligungen. Kontaktieren Sie uns zu Empfängern, Zielländern und Garantien Ihres Anliegens sowie zum Erhalt verfügbarer Kopien.
+
+7. Speicherdauer
+
+Gewöhnliche Support-Kommunikation wird höchstens 12 Monate nach Lösung des Problems aufbewahrt und dann gelöscht. Einzelne Nachweise können bei notwendigen gesetzlichen Pflichten oder Rechtsansprüchen länger und mit beschränktem Zugriff gespeichert werden. Minimale Aufzeichnungen über Datenschutzanfragen und Antworten werden mindestens 24 Monate aufbewahrt, wenn anwendbares Recht dies verlangt; nicht automatisch der gesamte E-Mail-Verlauf.
+
+Lokale Rekorde bleiben bis zur Löschung der App-Daten gespeichert. Eine Deinstallation entfernt Daten dieser Installation; Apple-Sicherungen können sie wiederherstellen. Werbe- und Einwilligungsdaten haben getrennte, von Anbieter und Zweck bestimmte Aufbewahrungsfristen; die Support-Frist gilt dafür nicht. Sicherungskopien der Anbieter folgen deren Löschplänen. Eine Deinstallation löscht nicht von selbst bereits bei Anbietern vorhandene Daten.
+
+8. Ihre Rechte ausüben
+
+Schreiben Sie an nicodextudio@gmail.com, wenn Sie Auskunft, Berichtigung, Löschung, eine übertragbare Kopie, Einschränkung, Widerspruch, Einwilligungswiderruf, Werbewiderspruch oder eine Datenschutzbeschwerde wünschen. Rechte hängen vom geltenden Recht ab und können Ausnahmen haben. Zur Prüfung von Identität und Vertretungsbefugnis fordern wir nur angemessene notwendige Angaben an und antworten fristgerecht. Anfragen sind normalerweise kostenlos; gesetzliche Ausnahmen erläutern wir. Bevollmächtigte können handeln, soweit das Gesetz es erlaubt. Ein Rechtsbehelf gegen eine Ablehnung ist möglich, wenn vorgesehen. Geschützte Rechte auszuüben führt zu keiner Diskriminierung. Falls nötig helfen wir, den verantwortlichen Anbieter festzustellen.
+
+9. Regionale Informationen
+
+EWR, Vereinigtes Königreich und Schweiz: Anwendbare Rechte umfassen Auskunft, Berichtigung, Löschung, Einschränkung, Übertragbarkeit, Widerspruch und Widerruf. Sie können sich bei Ihrer zuständigen Behörde beschweren; in Frankreich ist dies die CNIL.
+
+USA: Soweit einzelstaatliche Gesetze auf uns zutreffen, können Rechte auf Information/Auskunft, Berichtigung, Löschung, Übertragbarkeit und Ablehnung von Verkauf, Weitergabe oder zielgerichteter Werbung bestehen. Auch Offenlegungen bei nicht personalisierter Werbung können unter gesetzliche Definitionen fallen. Nutzen Sie die Datenschutzauswahl oder schreiben Sie uns; Vertretungs- und Beschwerderechte gelten, soweit gesetzlich vorgesehen.
+
+Kanada und Brasilien: Rechte können Auskunft, Berichtigung, Löschung, Informationen zur Weitergabe, Widerruf und gegebenenfalls Übertragbarkeit oder Überprüfung automatisierter Entscheidungen umfassen. Sie können sich an die zuständige Datenschutzbehörde wenden.
+
+Andere Orte: Örtliche Rechte und zwingende Schutzvorschriften bleiben bestehen. Übersetzungen ändern keine gesetzlichen Rechte und erlauben keine örtlich verbotene Verarbeitung.
+
+10. Minderjährige, Änderungen und Kontakt
+
+ChromArcade richtet sich an ein allgemeines Publikum und nicht speziell an Kinder. Gesetzlicher Minderjährigenschutz bleibt hiervon unberührt. Vermuten Sie, dass uns Daten eines Kindes übermittelt wurden, kontaktieren Sie nicodextudio@gmail.com, damit wir den Fall prüfen und bearbeiten können. Bei Änderungen unserer Verfahren aktualisieren wir diese Erklärung und informieren zusätzlich oder holen neue Einwilligungen ein, wenn erforderlich. Das obige Datum bezeichnet diese Fassung.
+
+Informationen der Anbieter und französische Aufsichtsbehörde
+
+Google Privacy: https://policies.google.com/privacy
+Google Partners: https://policies.google.com/technologies/partner-sites
+Google International Transfers: https://policies.google.com/privacy/frameworks
+CNIL: https://www.cnil.fr/

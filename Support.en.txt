@@ -1,0 +1,37 @@
+CHROMARCADE SUPPORT
+
+Need help with ChromArcade, ColorSpot, ColorBlend, or ColorSweep?
+
+Contact: nicodextudio@gmail.com
+
+When reporting a problem, please include:
+- The game and mode you were using.
+- Your iPhone or iPad model and iOS/iPadOS version.
+- The ChromArcade version shown in your device's app settings or the App Store.
+- What happened and the steps that reproduce it.
+- A screenshot, if helpful. Remove any personal information you do not want to share.
+
+Frequently asked questions
+
+Do I need an account?
+No. ChromArcade does not require registration.
+
+Can I play with a friend?
+ColorSweep supports local two-player play on one device. Online multiplayer is not included.
+
+Are my records shared between devices?
+No. ColorSpot and ColorBlend records are stored locally. Cross-device syncing is not currently included.
+
+Can I change my advertising privacy choices?
+Use Privacy choices on a welcome screen when that option is available. The options shown depend on your region and the advertising privacy requirements that apply.
+
+Why is a banner area empty?
+An advertisement may be unavailable because of consent settings, connectivity, or ad availability. You can continue playing.
+
+Can deleting the app remove my records?
+Yes. Deleting the app removes its local data from that installation. Device backups and restoration are managed by Apple and your backup settings.
+
+Privacy questions
+Email nicodextudio@gmail.com. Our privacy policy will be available from the app and our public privacy-policy page once published.
+
+Ordinary support correspondence is retained for up to 12 months after the issue is resolved and then deleted, except where specific records are needed for legal obligations or claims.

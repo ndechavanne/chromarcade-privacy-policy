@@ -1,0 +1,32 @@
+ASSISTANCE CHROMARCADE
+
+Besoin d’aide avec ChromArcade, ColorSpot, ColorBlend ou ColorSweep ?
+Contact : nicodextudio@gmail.com
+
+Pour signaler un problème, précisez :
+- Le jeu et le mode utilisés.
+- Le modèle d’iPhone ou d’iPad et la version d’iOS/iPadOS.
+- La version de ChromArcade indiquée dans les informations de l’application sur l’appareil ou dans l’App Store.
+- Ce qui s’est produit et les étapes permettant de reproduire le problème.
+- Une capture d’écran si elle est utile, en retirant les informations personnelles que vous ne souhaitez pas partager.
+
+Faut-il un compte ?
+Non, aucune inscription n’est nécessaire.
+
+Peut-on jouer avec un ami ?
+ColorSweep propose un mode local à deux joueurs sur le même appareil. Le multijoueur en ligne n’est pas inclus.
+
+Les records sont-ils synchronisés entre appareils ?
+Non. Les records de ColorSpot et ColorBlend restent sur l’appareil. La synchronisation entre appareils n’est pas incluse.
+
+Comment modifier mes choix publicitaires ?
+Utilisez « Privacy choices » sur un écran d’accueil lorsque cette option est disponible. Les choix présentés dépendent de votre région et des exigences applicables.
+
+Pourquoi l’emplacement publicitaire est-il vide ?
+Une publicité peut être indisponible en raison des choix de confidentialité, de la connexion ou de la disponibilité des annonces. Vous pouvez continuer à jouer.
+
+Supprimer l’application peut-il effacer mes records ?
+Oui. La désinstallation supprime les données locales de cette installation. Apple et vos réglages de sauvegarde déterminent leur éventuelle restauration.
+
+Confidentialité
+Écrivez à nicodextudio@gmail.com. Notre politique sera accessible dans l’application et sur sa page publique après publication. Les échanges d’assistance ordinaires sont conservés au maximum 12 mois après résolution, puis supprimés, sauf obligations légales ou contentieux justifiant certains documents.

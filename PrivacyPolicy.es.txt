@@ -1,0 +1,64 @@
+Política de privacidad de ChromArcade
+
+Última actualización: 4 de diciembre de 2026
+
+Contacto de privacidad y asistencia: nicodextudio@gmail.com
+
+1. Responsable del tratamiento
+
+ChromArcade es operado por Nicolas Dechavanne, desarrollador independiente establecido en Francia y responsable de la información personal que tratamos. Esta política abarca ChromArcade, ColorSpot, ColorBlend, ColorSweep y las comunicaciones de asistencia. Las prácticas son las mismas en todos los idiomas; siguen siendo aplicables los derechos establecidos por la legislación local. Contacto: nicodextudio@gmail.com.
+
+2. Datos del juego en su dispositivo
+
+No se necesita una cuenta. Los juegos funcionan localmente. ColorSpot y ColorBlend guardan las mejores puntuaciones y récords en el almacenamiento de la aplicación; ColorSweep mantiene la partida actual en memoria. No operamos un servidor que reciba sus puntuaciones. Dos personas juegan en un único dispositivo; no hay multijugador en línea ni sincronización de cuentas. Las copias de seguridad de Apple pueden incluir datos locales según sus ajustes.
+
+3. Publicidad y sus opciones
+
+Cuando se activa la publicidad, las pantallas de bienvenida utilizan Google AdMob y Google User Messaging Platform para las opciones de privacidad pertinentes. Nuestras solicitudes piden expresamente anuncios no personalizados, sin segmentación basada en intereses. Esto no significa que no se traten datos personales: el SDK trata información de red/IP, identificadores del dispositivo o de la aplicación, impresiones e interacciones publicitarias y datos de diagnóstico y rendimiento para mostrar anuncios, limitar su frecuencia, medir resultados y prevenir fraudes. La IP puede revelar una ubicación aproximada. El tratamiento concreto depende de su región, permisos y decisiones.
+
+No solicitamos el permiso App Tracking Transparency de Apple ni acceso a la ubicación precisa, contactos, fotos, cámara o micrófono. La publicidad no personalizada puede seguir necesitando consentimiento para identificadores o almacenamiento. Los mensajes y controles de privacidad aplicables regulan las solicitudes de anuncios. Cuando esté disponible, abra «Privacy choices» desde una pantalla de bienvenida para revisar o retirar su consentimiento. Los juegos siguen siendo utilizables sin anuncios; la retirada no invalida el tratamiento lícito anterior.
+
+4. Información de asistencia
+
+Si escribe a nicodextudio@gmail.com, recibimos su dirección de remitente, el mensaje y los archivos adjuntos que aporte. Los usamos para responder e investigar su problema. Gmail gestiona estas comunicaciones conforme a las condiciones aplicables de Google. Facilitar información es voluntario, pero sin detalles suficientes quizá no podamos responder o resolver el problema. No envíe contraseñas ni información sensible innecesaria.
+
+5. Finalidades y bases jurídicas
+
+Respecto de la información bajo nuestra responsabilidad, nos basamos en nuestro interés legítimo en responder y resolver problemas, respetando sus derechos; en obligaciones legales para registros y solicitudes de derechos; y en el consentimiento cuando sea necesario para la publicidad o el acceso/almacenamiento en el dispositivo. El consentimiento publicitario no es condición para jugar. No utilizamos los mensajes de asistencia para marketing ni para decisiones exclusivamente automatizadas con efectos jurídicos o similares significativos. Otros usos requieren una base jurídica adecuada y una información actualizada.
+
+6. Destinatarios y tratamiento internacional
+
+Google trata la información publicitaria y de consentimiento; los posibles socios publicitarios se identifican en los controles de privacidad aplicables. Google Gmail trata los correos de asistencia. También podemos comunicar información cuando la ley lo exija o sea necesario para reclamaciones legales. No publicamos sus mensajes ni sus récords.
+
+Los proveedores pueden tratar información fuera de Francia o de su país, incluidos los Estados Unidos. Los enlaces inferiores describen la privacidad y las transferencias de Google. Cuando corresponda, las transferencias internacionales requieren un mecanismo autorizado, como una decisión de adecuación pertinente o garantías contractuales, junto con la información o el consentimiento local adicional exigido. Contáctenos para conocer los destinatarios, destinos y garantías pertinentes para su solicitud y cómo obtener las copias disponibles.
+
+7. Plazos de conservación
+
+Conservamos la correspondencia ordinaria de asistencia hasta 12 meses después de resolver el problema y después la eliminamos. Determinados registros pueden conservarse más tiempo cuando sea necesario por obligaciones legales o reclamaciones, con acceso restringido. Conservamos registros mínimos de solicitudes de privacidad y respuestas durante al menos 24 meses cuando la legislación aplicable lo exige; esto no obliga automáticamente a guardar toda la conversación.
+
+Las puntuaciones locales permanecen hasta eliminar los datos de la aplicación. Desinstalarla elimina los datos de esa instalación; las copias de Apple pueden restaurarlos. Los registros publicitarios y de consentimiento tienen plazos independientes según proveedores y finalidades; no se les aplica el plazo de los correos de asistencia. Las copias de seguridad de los proveedores siguen sus calendarios de eliminación. Desinstalar no borra por sí solo la información ya recibida por los proveedores.
+
+8. Cómo ejercer sus derechos
+
+Escriba a nicodextudio@gmail.com para solicitar acceso, rectificación, eliminación, una copia portable, limitación, oposición, retirada del consentimiento, opciones publicitarias o presentar una reclamación. Los derechos dependen de la legislación aplicable y pueden tener excepciones. Solo pedimos información proporcionada y necesaria para verificar la identidad y la representación, y respondemos en el plazo aplicable. Normalmente las solicitudes son gratuitas; explicaremos cualquier excepción legal. Un representante autorizado puede actuar cuando lo permita la ley. Puede recurrir una denegación cuando exista ese derecho. No discriminamos por ejercer derechos protegidos. Ayudaremos a identificar al proveedor responsable cuando proceda.
+
+9. Información regional
+
+EEE, Reino Unido y Suiza: los derechos aplicables incluyen acceso, rectificación, supresión, limitación, portabilidad, oposición y retirada del consentimiento. Puede reclamar ante su autoridad competente; en Francia es la CNIL.
+
+Estados Unidos: cuando nos sean aplicables las leyes estatales, puede haber derechos a conocer/acceder, rectificar, eliminar, obtener portabilidad y rechazar la venta, el intercambio o la publicidad dirigida. Las comunicaciones de datos para anuncios no personalizados también pueden entrar en definiciones reguladas. Use los controles o escríbanos; los derechos de representación y recurso se aplican cuando los prevea la ley.
+
+Canadá y Brasil: puede haber derechos de acceso, rectificación, eliminación, información sobre cesiones, retirada del consentimiento y, cuando lo prevea la ley, portabilidad o revisión de decisiones automatizadas. Puede acudir a la autoridad de privacidad competente.
+
+Otros lugares: siguen disponibles los derechos locales y las protecciones obligatorias. Una traducción no modifica sus derechos legales ni autoriza tratamientos prohibidos localmente.
+
+10. Menores, cambios y contacto
+
+ChromArcade se dirige al público general, no específicamente a niños. Esto no elimina la protección legal de los menores. Si cree que se nos ha facilitado información de un niño, contacte con nicodextudio@gmail.com para que podamos investigarlo y atender la situación. Actualizamos la política al cambiar nuestras prácticas y damos información adicional o solicitamos un nuevo consentimiento cuando sea necesario. La fecha superior identifica esta versión.
+
+Información de los proveedores y autoridad francesa de control
+
+Google Privacy: https://policies.google.com/privacy
+Google Partners: https://policies.google.com/technologies/partner-sites
+Google International Transfers: https://policies.google.com/privacy/frameworks
+CNIL: https://www.cnil.fr/
