@@ -7,7 +7,7 @@ Contact: nicodextudio@gmail.com
 When reporting a problem, please include:
 - The game and mode you were using.
 - Your iPhone or iPad model and iOS/iPadOS version.
-- The ChromArcade version shown in your device's app settings or the App Store.
+- The ChromArcade version and build number shown on the arcade home screen under About.
 - What happened and the steps that reproduce it.
 - A screenshot, if helpful. Remove any personal information you do not want to share.
 
@@ -32,6 +32,10 @@ Can deleting the app remove my records?
 Yes. Deleting the app removes its local data from that installation. Device backups and restoration are managed by Apple and your backup settings.
 
 Privacy questions
-Email nicodextudio@gmail.com. Our privacy policy will be available from the app and our public privacy-policy page once published.
+Read the English privacy policy:
+https://raw.githubusercontent.com/ndechavanne/chromarcade-privacy-policy/main/PrivacyPolicy.en.txt
+
+In the app, open About > Privacy policy from the ChromArcade home screen to choose a policy language.
+For privacy questions, email nicodextudio@gmail.com.
 
 Ordinary support correspondence is retained for up to 12 months after the issue is resolved and then deleted, except where specific records are needed for legal obligations or claims.

@@ -6,7 +6,7 @@ Contact : nicodextudio@gmail.com
 Pour signaler un problème, précisez :
 - Le jeu et le mode utilisés.
 - Le modèle d’iPhone ou d’iPad et la version d’iOS/iPadOS.
-- La version de ChromArcade indiquée dans les informations de l’application sur l’appareil ou dans l’App Store.
+- La version et le numéro de build de ChromArcade affichés sur l’écran d’accueil de l’arcade, dans « About ».
 - Ce qui s’est produit et les étapes permettant de reproduire le problème.
 - Une capture d’écran si elle est utile, en retirant les informations personnelles que vous ne souhaitez pas partager.
 
@@ -29,4 +29,10 @@ Supprimer l’application peut-il effacer mes records ?
 Oui. La désinstallation supprime les données locales de cette installation. Apple et vos réglages de sauvegarde déterminent leur éventuelle restauration.
 
 Confidentialité
-Écrivez à nicodextudio@gmail.com. Notre politique sera accessible dans l’application et sur sa page publique après publication. Les échanges d’assistance ordinaires sont conservés au maximum 12 mois après résolution, puis supprimés, sauf obligations légales ou contentieux justifiant certains documents.
+Consultez la politique de confidentialité en français :
+https://raw.githubusercontent.com/ndechavanne/chromarcade-privacy-policy/main/PrivacyPolicy.fr.txt
+
+Dans l’application, ouvrez « About » > « Privacy policy » depuis l’écran d’accueil de ChromArcade pour choisir une langue.
+Pour toute question relative à la confidentialité, écrivez à nicodextudio@gmail.com.
+
+Les échanges d’assistance ordinaires sont conservés au maximum 12 mois après résolution, puis supprimés, sauf obligations légales ou contentieux justifiant certains documents.
