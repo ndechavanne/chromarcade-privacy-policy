@@ -1,16 +1,16 @@
 Política de privacidad de ChromArcade
 
-Última actualización: 4 de diciembre de 2026
+Última actualización: 7 de diciembre de 2026
 
 Contacto de privacidad y asistencia: nicodextudio@gmail.com
 
 1. Responsable del tratamiento
 
-ChromArcade es operado por Nicolas Dechavanne, desarrollador independiente establecido en Francia y responsable de la información personal que tratamos. Esta política abarca ChromArcade, ColorSpot, ColorBlend, ColorSweep y las comunicaciones de asistencia. Las prácticas son las mismas en todos los idiomas; siguen siendo aplicables los derechos establecidos por la legislación local. Contacto: nicodextudio@gmail.com.
+ChromArcade es operado por Nicolas Dechavanne, desarrollador independiente establecido en Francia y responsable de la información personal que tratamos. Esta política abarca ChromArcade, ColorSpot, ColorBlend, ColorSweep, ColorLink y las comunicaciones de asistencia. Las prácticas son las mismas en todos los idiomas; siguen siendo aplicables los derechos establecidos por la legislación local. Contacto: nicodextudio@gmail.com.
 
 2. Datos del juego en su dispositivo
 
-No se necesita una cuenta. Los juegos funcionan localmente. ColorSpot y ColorBlend guardan las mejores puntuaciones y récords en el almacenamiento de la aplicación; ColorSweep mantiene la partida actual en memoria. No operamos un servidor que reciba sus puntuaciones. Dos personas juegan en un único dispositivo; no hay multijugador en línea ni sincronización de cuentas. Las copias de seguridad de Apple pueden incluir datos locales según sus ajustes.
+No se necesita una cuenta. Los juegos funcionan localmente. ColorSpot y ColorBlend guardan las mejores puntuaciones y récords en el almacenamiento de la aplicación; ColorSweep y ColorLink mantienen la partida actual en la memoria del dispositivo, incluidas las partidas contra el oponente informático de ColorLink que se ejecuta en el propio dispositivo. No operamos un servidor que reciba sus puntuaciones. Dos personas juegan en un único dispositivo; no hay multijugador en línea ni sincronización de cuentas. Las copias de seguridad de Apple pueden incluir datos locales según sus ajustes.
 
 3. Publicidad y sus opciones
 

@@ -1,16 +1,16 @@
 Politique de confidentialité de ChromArcade
 
-Dernière mise à jour : 4 décembre 2026
+Dernière mise à jour : 7 décembre 2026
 
 Contact pour la confidentialité et l’assistance: nicodextudio@gmail.com
 
 1. Responsable du traitement
 
-ChromArcade est exploité par Nicolas Dechavanne, développeur indépendant établi en France et responsable des données personnelles que nous traitons. Cette politique couvre ChromArcade, ColorSpot, ColorBlend, ColorSweep et les échanges avec l’assistance. Les pratiques décrites sont identiques dans toutes les langues ; les droits prévus par la législation locale restent applicables. Contact : nicodextudio@gmail.com.
+ChromArcade est exploité par Nicolas Dechavanne, développeur indépendant établi en France et responsable des données personnelles que nous traitons. Cette politique couvre ChromArcade, ColorSpot, ColorBlend, ColorSweep, ColorLink et les échanges avec l’assistance. Les pratiques décrites sont identiques dans toutes les langues ; les droits prévus par la législation locale restent applicables. Contact : nicodextudio@gmail.com.
 
 2. Données de jeu sur votre appareil
 
-Aucun compte n’est nécessaire. Les jeux fonctionnent localement. ColorSpot et ColorBlend enregistrent les meilleurs scores et records dans l’espace de stockage de l’application ; ColorSweep conserve la partie en cours en mémoire. Nous n’exploitons pas de serveur recevant vos scores. Le mode à deux joueurs utilise un seul appareil ; il n’existe ni jeu multijoueur en ligne ni synchronisation de comptes. Les sauvegardes Apple peuvent inclure les données locales de l’application selon vos réglages.
+Aucun compte n’est nécessaire. Les jeux fonctionnent localement. ColorSpot et ColorBlend enregistrent les meilleurs scores et records dans l’espace de stockage de l’application ; ColorSweep et ColorLink conservent la partie en cours dans la mémoire de l’appareil, y compris les parties contre l’adversaire informatique de ColorLink exécuté sur l’appareil. Nous n’exploitons pas de serveur recevant vos scores. Le mode à deux joueurs utilise un seul appareil ; il n’existe ni jeu multijoueur en ligne ni synchronisation de comptes. Les sauvegardes Apple peuvent inclure les données locales de l’application selon vos réglages.
 
 3. Publicité et choix de confidentialité
 

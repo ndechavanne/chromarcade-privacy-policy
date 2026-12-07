@@ -1,16 +1,16 @@
 ChromArcade 隱私權政策
 
-最後更新：2026年12月4日
+最後更新：2026年12月7日
 
 隱私權與支援聯絡信箱: nicodextudio@gmail.com
 
 1. 個人資料處理責任方
 
-ChromArcade 由設於法國的獨立開發者 Nicolas Dechavanne 營運，並對我們處理的個人資料負責。本政策適用於 ChromArcade、ColorSpot、ColorBlend、ColorSweep 及支援通訊。各語言版本描述相同做法；當地法律規定的權利仍然適用。聯絡信箱：nicodextudio@gmail.com。
+ChromArcade 由設於法國的獨立開發者 Nicolas Dechavanne 營運，並對我們處理的個人資料負責。本政策適用於 ChromArcade、ColorSpot、ColorBlend、ColorSweep、ColorLink 及支援通訊。各語言版本描述相同做法；當地法律規定的權利仍然適用。聯絡信箱：nicodextudio@gmail.com。
 
 2. 裝置中的遊戲資料
 
-不需要註冊帳號。遊戲在裝置本機執行。ColorSpot 和 ColorBlend 將最高分及紀錄儲存在 App 的裝置儲存空間中；ColorSweep 將當前遊戲保留於記憶體。我們不營運接收遊戲分數的伺服器。雙人模式使用同一台裝置，不提供線上多人遊戲或帳號同步。Apple 裝置備份可能依您的設定包含本機 App 資料。
+不需要註冊帳號。遊戲在裝置本機執行。ColorSpot 和 ColorBlend 將最高分及紀錄儲存在 App 的裝置儲存空間中；ColorSweep 和 ColorLink 將當前對局保留在裝置記憶體中；ColorLink 的電腦對手也在裝置本機執行。我們不營運接收遊戲分數的伺服器。雙人模式使用同一台裝置，不提供線上多人遊戲或帳號同步。Apple 裝置備份可能依您的設定包含本機 App 資料。
 
 3. 廣告及您的選擇
 

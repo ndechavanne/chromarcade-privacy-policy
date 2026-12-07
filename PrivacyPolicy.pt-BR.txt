@@ -1,16 +1,16 @@
 Política de Privacidade do ChromArcade
 
-Última atualização: 4 de dezembro de 2026
+Última atualização: 7 de dezembro de 2026
 
 Contato para privacidade e suporte: nicodextudio@gmail.com
 
 1. Responsável pelo tratamento
 
-O ChromArcade é operado por Nicolas Dechavanne, desenvolvedor independente estabelecido na França e controlador das informações pessoais que tratamos. Esta política abrange ChromArcade, ColorSpot, ColorBlend, ColorSweep e as comunicações de suporte. As práticas são as mesmas em todos os idiomas; os direitos previstos na legislação local continuam aplicáveis. Contato: nicodextudio@gmail.com.
+O ChromArcade é operado por Nicolas Dechavanne, desenvolvedor independente estabelecido na França e controlador das informações pessoais que tratamos. Esta política abrange ChromArcade, ColorSpot, ColorBlend, ColorSweep, ColorLink e as comunicações de suporte. As práticas são as mesmas em todos os idiomas; os direitos previstos na legislação local continuam aplicáveis. Contato: nicodextudio@gmail.com.
 
 2. Dados de jogo no dispositivo
 
-Não é necessário criar uma conta. Os jogos funcionam localmente. ColorSpot e ColorBlend armazenam melhores pontuações e recordes no espaço do aplicativo; ColorSweep mantém a partida atual na memória. Não operamos um servidor que receba suas pontuações. O modo para duas pessoas usa um único dispositivo; não há multijogador online nem sincronização de contas. Os backups da Apple podem incluir dados locais conforme suas configurações.
+Não é necessário criar uma conta. Os jogos funcionam localmente. ColorSpot e ColorBlend armazenam melhores pontuações e recordes no espaço do aplicativo; ColorSweep e ColorLink mantêm a partida atual na memória do dispositivo, inclusive partidas contra o adversário controlado pelo computador do ColorLink, executado no próprio dispositivo. Não operamos um servidor que receba suas pontuações. O modo para duas pessoas usa um único dispositivo; não há multijogador online nem sincronização de contas. Os backups da Apple podem incluir dados locais conforme suas configurações.
 
 3. Publicidade e suas escolhas
 

@@ -1,16 +1,16 @@
 ChromArcade Privacy Policy
 
-Last updated: 4 December 2026
+Last updated: 7 December 2026
 
 Privacy and support contact: nicodextudio@gmail.com
 
 1. Who is responsible
 
-ChromArcade is operated by Nicolas Dechavanne, an individual developer based in France and the controller for the personal information we handle. This policy covers ChromArcade, ColorSpot, ColorBlend, ColorSweep, and support communications. The same practices apply in every language; local legal rights remain applicable. Contact: nicodextudio@gmail.com.
+ChromArcade is operated by Nicolas Dechavanne, an individual developer based in France and the controller for the personal information we handle. This policy covers ChromArcade, ColorSpot, ColorBlend, ColorSweep, ColorLink, and support communications. The same practices apply in every language; local legal rights remain applicable. Contact: nicodextudio@gmail.com.
 
 2. Game data on your device
 
-No account is required. Games run locally. ColorSpot and ColorBlend store high scores and records in the app’s device storage; ColorSweep holds the current session in memory. We do not operate a server receiving your game scores. Two-player play uses one device; there is no online multiplayer or account synchronization. Apple device backups can include local app data according to your settings.
+No account is required. Games run locally. ColorSpot and ColorBlend store high scores and records in the app’s device storage; ColorSweep and ColorLink hold the current match in device memory, including matches against ColorLink’s on-device computer opponent. We do not operate a server receiving your game scores. Two-player play uses one device; there is no online multiplayer or account synchronization. Apple device backups can include local app data according to your settings.
 
 3. Advertising and your choices
 

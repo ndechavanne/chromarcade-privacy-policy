@@ -1,16 +1,16 @@
 Datenschutzerklärung für ChromArcade
 
-Stand: 4. Dezember 2026
+Stand: 7. Dezember 2026
 
 Kontakt für Datenschutz und Support: nicodextudio@gmail.com
 
 1. Verantwortlicher
 
-ChromArcade wird von Nicolas Dechavanne, einem selbstständigen Entwickler mit Sitz in Frankreich, betrieben. Er ist für die von uns verarbeiteten personenbezogenen Daten verantwortlich. Diese Erklärung gilt für ChromArcade, ColorSpot, ColorBlend, ColorSweep und Support-Kommunikation. Die beschriebenen Verfahren sind in allen Sprachen gleich; örtliche gesetzliche Rechte bleiben bestehen. Kontakt: nicodextudio@gmail.com.
+ChromArcade wird von Nicolas Dechavanne, einem selbstständigen Entwickler mit Sitz in Frankreich, betrieben. Er ist für die von uns verarbeiteten personenbezogenen Daten verantwortlich. Diese Erklärung gilt für ChromArcade, ColorSpot, ColorBlend, ColorSweep, ColorLink und Support-Kommunikation. Die beschriebenen Verfahren sind in allen Sprachen gleich; örtliche gesetzliche Rechte bleiben bestehen. Kontakt: nicodextudio@gmail.com.
 
 2. Spieldaten auf Ihrem Gerät
 
-Ein Konto ist nicht erforderlich. Die Spiele laufen lokal. ColorSpot und ColorBlend speichern Bestleistungen und Rekorde im Gerätespeicher der App; ColorSweep hält die laufende Partie im Arbeitsspeicher. Wir betreiben keinen Server, der Ihre Spielstände empfängt. Zwei Personen spielen auf einem Gerät; Online-Mehrspieler und Kontosynchronisierung sind nicht vorhanden. Apple-Gerätesicherungen können je nach Ihren Einstellungen lokale App-Daten enthalten.
+Ein Konto ist nicht erforderlich. Die Spiele laufen lokal. ColorSpot und ColorBlend speichern Bestleistungen und Rekorde im Gerätespeicher der App; ColorSweep und ColorLink halten die laufende Partie im Arbeitsspeicher des Geräts, auch beim Spielen gegen den lokal auf dem Gerät ausgeführten Computergegner von ColorLink. Wir betreiben keinen Server, der Ihre Spielstände empfängt. Zwei Personen spielen auf einem Gerät; Online-Mehrspieler und Kontosynchronisierung sind nicht vorhanden. Apple-Gerätesicherungen können je nach Ihren Einstellungen lokale App-Daten enthalten.
 
 3. Werbung und Ihre Auswahlmöglichkeiten
 

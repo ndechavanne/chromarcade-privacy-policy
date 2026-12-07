@@ -1,16 +1,16 @@
 Informativa sulla privacy di ChromArcade
 
-Ultimo aggiornamento: 4 dicembre 2026
+Ultimo aggiornamento: 7 dicembre 2026
 
 Contatto per privacy e assistenza: nicodextudio@gmail.com
 
 1. Titolare del trattamento
 
-ChromArcade è gestita da Nicolas Dechavanne, sviluppatore indipendente con sede in Francia e titolare dei dati personali che trattiamo. Questa informativa riguarda ChromArcade, ColorSpot, ColorBlend, ColorSweep e le comunicazioni di assistenza. Le pratiche descritte sono identiche in tutte le lingue; restano applicabili i diritti previsti dalla legge locale. Contatto: nicodextudio@gmail.com.
+ChromArcade è gestita da Nicolas Dechavanne, sviluppatore indipendente con sede in Francia e titolare dei dati personali che trattiamo. Questa informativa riguarda ChromArcade, ColorSpot, ColorBlend, ColorSweep, ColorLink e le comunicazioni di assistenza. Le pratiche descritte sono identiche in tutte le lingue; restano applicabili i diritti previsti dalla legge locale. Contatto: nicodextudio@gmail.com.
 
 2. Dati di gioco sul dispositivo
 
-Non è richiesto un account. I giochi funzionano localmente. ColorSpot e ColorBlend salvano punteggi migliori e record nello spazio dell’app sul dispositivo; ColorSweep mantiene in memoria la partita in corso. Non gestiamo server che ricevono i punteggi. Due persone giocano sullo stesso dispositivo; non sono presenti multigiocatore online o sincronizzazione di account. I backup Apple possono includere i dati locali secondo le impostazioni del dispositivo.
+Non è richiesto un account. I giochi funzionano localmente. ColorSpot e ColorBlend salvano punteggi migliori e record nello spazio dell’app sul dispositivo; ColorSweep e ColorLink mantengono la partita in corso nella memoria del dispositivo, comprese le partite contro l’avversario controllato dal computer di ColorLink, eseguito sul dispositivo stesso. Non gestiamo server che ricevono i punteggi. Due persone giocano sullo stesso dispositivo; non sono presenti multigiocatore online o sincronizzazione di account. I backup Apple possono includere i dati locali secondo le impostazioni del dispositivo.
 
 3. Pubblicità e scelte disponibili
 
