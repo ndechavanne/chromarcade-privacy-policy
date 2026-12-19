@@ -1,8 +1,8 @@
 CHROMARCADE SUPPORT
 
-Need help with ChromArcade, ColorSpot, ColorBlend, or ColorSweep?
+Need help with ChromArcade, ColorFocus, ColorBlend, ColorSweep, ColorLink, or ColorRise?
 
-Contact: nicodextudio@gmail.com
+Contact: support@nicodextudio.com
 
 When reporting a problem, please include:
 - The game and mode you were using.
@@ -17,13 +17,13 @@ Do I need an account?
 No. ChromArcade does not require registration.
 
 Can I play with a friend?
-ColorSweep supports local two-player play on one device. Online multiplayer is not included.
+ColorSweep and ColorLink support local two-player play on one device. Online multiplayer is not included.
 
 Are my records shared between devices?
-No. ColorSpot and ColorBlend records are stored locally. Cross-device syncing is not currently included.
+No. ColorFocus, ColorBlend and ColorRise records are stored locally. Cross-device syncing is not currently included.
 
 Can I change my advertising privacy choices?
-Use Privacy choices on a welcome screen when that option is available. The options shown depend on your region and the advertising privacy requirements that apply.
+From the ChromArcade home screen, open About > Privacy choices when that option is available. The options shown depend on your region and the advertising privacy requirements that apply.
 
 Why is a banner area empty?
 An advertisement may be unavailable because of consent settings, connectivity, or ad availability. You can continue playing.
@@ -36,6 +36,6 @@ Read the English privacy policy:
 https://raw.githubusercontent.com/ndechavanne/chromarcade-privacy-policy/main/PrivacyPolicy.en.txt
 
 In the app, open About > Privacy policy from the ChromArcade home screen to choose a policy language.
-For privacy questions, email nicodextudio@gmail.com.
+For privacy questions, email support@nicodextudio.com.
 
 Ordinary support correspondence is retained for up to 12 months after the issue is resolved and then deleted, except where specific records are needed for legal obligations or claims.

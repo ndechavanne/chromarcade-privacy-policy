@@ -1,26 +1,26 @@
 Política de privacidad de ChromArcade
 
-Última actualización: 7 de diciembre de 2026
+Última actualización: 8 de diciembre de 2026
 
-Contacto de privacidad y asistencia: nicodextudio@gmail.com
+Contacto de privacidad y asistencia: support@nicodextudio.com
 
 1. Responsable del tratamiento
 
-ChromArcade es operado por Nicolas Dechavanne, desarrollador independiente establecido en Francia y responsable de la información personal que tratamos. Esta política abarca ChromArcade, ColorSpot, ColorBlend, ColorSweep, ColorLink y las comunicaciones de asistencia. Las prácticas son las mismas en todos los idiomas; siguen siendo aplicables los derechos establecidos por la legislación local. Contacto: nicodextudio@gmail.com.
+ChromArcade es operado por Nicolas Dechavanne, desarrollador independiente establecido en Francia y responsable de la información personal que tratamos. Esta política abarca ChromArcade, ColorFocus, ColorBlend, ColorSweep, ColorLink, ColorRise y las comunicaciones de asistencia. Las prácticas son las mismas en todos los idiomas; siguen siendo aplicables los derechos establecidos por la legislación local. Contacto: support@nicodextudio.com.
 
 2. Datos del juego en su dispositivo
 
-No se necesita una cuenta. Los juegos funcionan localmente. ColorSpot y ColorBlend guardan las mejores puntuaciones y récords en el almacenamiento de la aplicación; ColorSweep y ColorLink mantienen la partida actual en la memoria del dispositivo, incluidas las partidas contra el oponente informático de ColorLink que se ejecuta en el propio dispositivo. No operamos un servidor que reciba sus puntuaciones. Dos personas juegan en un único dispositivo; no hay multijugador en línea ni sincronización de cuentas. Las copias de seguridad de Apple pueden incluir datos locales según sus ajustes.
+No se necesita una cuenta. Los juegos funcionan localmente. ColorFocus y ColorBlend guardan las mejores puntuaciones y récords en el almacenamiento de la aplicación; ColorSweep y ColorLink mantienen la partida actual en la memoria del dispositivo, incluidas las partidas contra el oponente informático de ColorLink que se ejecuta en el propio dispositivo. No operamos un servidor que reciba sus puntuaciones. Dos personas juegan en un único dispositivo; no hay multijugador en línea ni sincronización de cuentas. Las copias de seguridad de Apple pueden incluir datos locales según sus ajustes. ColorRise también guarda la mayor altura alcanzada de forma local en su dispositivo.
 
 3. Publicidad y sus opciones
 
 Cuando se activa la publicidad, las pantallas de bienvenida utilizan Google AdMob y Google User Messaging Platform para las opciones de privacidad pertinentes. Nuestras solicitudes piden expresamente anuncios no personalizados, sin segmentación basada en intereses. Esto no significa que no se traten datos personales: el SDK trata información de red/IP, identificadores del dispositivo o de la aplicación, impresiones e interacciones publicitarias y datos de diagnóstico y rendimiento para mostrar anuncios, limitar su frecuencia, medir resultados y prevenir fraudes. La IP puede revelar una ubicación aproximada. El tratamiento concreto depende de su región, permisos y decisiones.
 
-No solicitamos el permiso App Tracking Transparency de Apple ni acceso a la ubicación precisa, contactos, fotos, cámara o micrófono. La publicidad no personalizada puede seguir necesitando consentimiento para identificadores o almacenamiento. Los mensajes y controles de privacidad aplicables regulan las solicitudes de anuncios. Cuando esté disponible, abra «Privacy choices» desde una pantalla de bienvenida para revisar o retirar su consentimiento. Los juegos siguen siendo utilizables sin anuncios; la retirada no invalida el tratamiento lícito anterior.
+No solicitamos el permiso App Tracking Transparency de Apple ni acceso a la ubicación precisa, contactos, fotos, cámara o micrófono. La publicidad no personalizada puede seguir necesitando consentimiento para identificadores o almacenamiento. Los mensajes y controles de privacidad aplicables regulan las solicitudes de anuncios. Cuando esté disponible, abra «About» > «Privacy choices» desde la pantalla de inicio de ChromArcade para revisar o retirar su consentimiento. Los juegos siguen siendo utilizables sin anuncios; la retirada no invalida el tratamiento lícito anterior.
 
 4. Información de asistencia
 
-Si escribe a nicodextudio@gmail.com, recibimos su dirección de remitente, el mensaje y los archivos adjuntos que aporte. Los usamos para responder e investigar su problema. Gmail gestiona estas comunicaciones conforme a las condiciones aplicables de Google. Facilitar información es voluntario, pero sin detalles suficientes quizá no podamos responder o resolver el problema. No envíe contraseñas ni información sensible innecesaria.
+Si escribe a support@nicodextudio.com, recibimos su dirección de remitente, el mensaje y los archivos adjuntos que aporte. Los usamos para responder e investigar su problema. Facilitar información es voluntario, pero sin detalles suficientes quizá no podamos responder o resolver el problema. No envíe contraseñas ni información sensible innecesaria.
 
 5. Finalidades y bases jurídicas
 
@@ -28,7 +28,7 @@ Respecto de la información bajo nuestra responsabilidad, nos basamos en nuestro
 
 6. Destinatarios y tratamiento internacional
 
-Google trata la información publicitaria y de consentimiento; los posibles socios publicitarios se identifican en los controles de privacidad aplicables. Google Gmail trata los correos de asistencia. También podemos comunicar información cuando la ley lo exija o sea necesario para reclamaciones legales. No publicamos sus mensajes ni sus récords.
+Google trata la información publicitaria y de consentimiento; los posibles socios publicitarios se identifican en los controles de privacidad aplicables. Nuestro proveedor de correo electrónico procesa los mensajes de asistencia. También podemos comunicar información cuando la ley lo exija o sea necesario para reclamaciones legales. No publicamos sus mensajes ni sus récords.
 
 Los proveedores pueden tratar información fuera de Francia o de su país, incluidos los Estados Unidos. Los enlaces inferiores describen la privacidad y las transferencias de Google. Cuando corresponda, las transferencias internacionales requieren un mecanismo autorizado, como una decisión de adecuación pertinente o garantías contractuales, junto con la información o el consentimiento local adicional exigido. Contáctenos para conocer los destinatarios, destinos y garantías pertinentes para su solicitud y cómo obtener las copias disponibles.
 
@@ -40,7 +40,7 @@ Las puntuaciones locales permanecen hasta eliminar los datos de la aplicación. 
 
 8. Cómo ejercer sus derechos
 
-Escriba a nicodextudio@gmail.com para solicitar acceso, rectificación, eliminación, una copia portable, limitación, oposición, retirada del consentimiento, opciones publicitarias o presentar una reclamación. Los derechos dependen de la legislación aplicable y pueden tener excepciones. Solo pedimos información proporcionada y necesaria para verificar la identidad y la representación, y respondemos en el plazo aplicable. Normalmente las solicitudes son gratuitas; explicaremos cualquier excepción legal. Un representante autorizado puede actuar cuando lo permita la ley. Puede recurrir una denegación cuando exista ese derecho. No discriminamos por ejercer derechos protegidos. Ayudaremos a identificar al proveedor responsable cuando proceda.
+Escriba a support@nicodextudio.com para solicitar acceso, rectificación, eliminación, una copia portable, limitación, oposición, retirada del consentimiento, opciones publicitarias o presentar una reclamación. Los derechos dependen de la legislación aplicable y pueden tener excepciones. Solo pedimos información proporcionada y necesaria para verificar la identidad y la representación, y respondemos en el plazo aplicable. Normalmente las solicitudes son gratuitas; explicaremos cualquier excepción legal. Un representante autorizado puede actuar cuando lo permita la ley. Puede recurrir una denegación cuando exista ese derecho. No discriminamos por ejercer derechos protegidos. Ayudaremos a identificar al proveedor responsable cuando proceda.
 
 9. Información regional
 
@@ -54,7 +54,7 @@ Otros lugares: siguen disponibles los derechos locales y las protecciones obliga
 
 10. Menores, cambios y contacto
 
-ChromArcade se dirige al público general, no específicamente a niños. Esto no elimina la protección legal de los menores. Si cree que se nos ha facilitado información de un niño, contacte con nicodextudio@gmail.com para que podamos investigarlo y atender la situación. Actualizamos la política al cambiar nuestras prácticas y damos información adicional o solicitamos un nuevo consentimiento cuando sea necesario. La fecha superior identifica esta versión.
+ChromArcade se dirige al público general, no específicamente a niños. Esto no elimina la protección legal de los menores. Si cree que se nos ha facilitado información de un niño, contacte con support@nicodextudio.com para que podamos investigarlo y atender la situación. Actualizamos la política al cambiar nuestras prácticas y damos información adicional o solicitamos un nuevo consentimiento cuando sea necesario. La fecha superior identifica esta versión.
 
 Información de los proveedores y autoridad francesa de control
 

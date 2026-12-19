@@ -1,7 +1,7 @@
 ASSISTANCE CHROMARCADE
 
-Besoin d’aide avec ChromArcade, ColorSpot, ColorBlend ou ColorSweep ?
-Contact : nicodextudio@gmail.com
+Besoin d’aide avec ChromArcade, ColorFocus, ColorBlend, ColorSweep, ColorLink ou ColorRise ?
+Contact : support@nicodextudio.com
 
 Pour signaler un problème, précisez :
 - Le jeu et le mode utilisés.
@@ -14,13 +14,13 @@ Faut-il un compte ?
 Non, aucune inscription n’est nécessaire.
 
 Peut-on jouer avec un ami ?
-ColorSweep propose un mode local à deux joueurs sur le même appareil. Le multijoueur en ligne n’est pas inclus.
+ColorSweep et ColorLink proposent un mode local à deux joueurs sur le même appareil. Le multijoueur en ligne n’est pas inclus.
 
 Les records sont-ils synchronisés entre appareils ?
-Non. Les records de ColorSpot et ColorBlend restent sur l’appareil. La synchronisation entre appareils n’est pas incluse.
+Non. Les records de ColorFocus, ColorBlend et ColorRise restent sur l’appareil. La synchronisation entre appareils n’est pas incluse.
 
 Comment modifier mes choix publicitaires ?
-Utilisez « Privacy choices » sur un écran d’accueil lorsque cette option est disponible. Les choix présentés dépendent de votre région et des exigences applicables.
+Depuis l’écran d’accueil de ChromArcade, ouvrez « About » > « Privacy choices » lorsque cette option est disponible. Les choix présentés dépendent de votre région et des exigences applicables.
 
 Pourquoi l’emplacement publicitaire est-il vide ?
 Une publicité peut être indisponible en raison des choix de confidentialité, de la connexion ou de la disponibilité des annonces. Vous pouvez continuer à jouer.
@@ -33,6 +33,6 @@ Consultez la politique de confidentialité en français :
 https://raw.githubusercontent.com/ndechavanne/chromarcade-privacy-policy/main/PrivacyPolicy.fr.txt
 
 Dans l’application, ouvrez « About » > « Privacy policy » depuis l’écran d’accueil de ChromArcade pour choisir une langue.
-Pour toute question relative à la confidentialité, écrivez à nicodextudio@gmail.com.
+Pour toute question relative à la confidentialité, écrivez à support@nicodextudio.com.
 
 Les échanges d’assistance ordinaires sont conservés au maximum 12 mois après résolution, puis supprimés, sauf obligations légales ou contentieux justifiant certains documents.

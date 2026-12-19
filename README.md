@@ -1,10 +1,10 @@
 # ChromArcade privacy and support
 
-Privacy policies and support information for ChromArcade, including ColorSpot, ColorBlend and ColorSweep.
+Privacy policies and support information for ChromArcade, including ColorFocus, ColorBlend, ColorSweep, ColorLink and ColorRise.
 
 Developer: Nicolas Dechavanne, France.
 
-Contact: nicodextudio@gmail.com
+Contact: support@nicodextudio.com
 
 ## Privacy policy
 

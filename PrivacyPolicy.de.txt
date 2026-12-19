@@ -1,26 +1,26 @@
 Datenschutzerklärung für ChromArcade
 
-Stand: 7. Dezember 2026
+Stand: 8. Dezember 2026
 
-Kontakt für Datenschutz und Support: nicodextudio@gmail.com
+Kontakt für Datenschutz und Support: support@nicodextudio.com
 
 1. Verantwortlicher
 
-ChromArcade wird von Nicolas Dechavanne, einem selbstständigen Entwickler mit Sitz in Frankreich, betrieben. Er ist für die von uns verarbeiteten personenbezogenen Daten verantwortlich. Diese Erklärung gilt für ChromArcade, ColorSpot, ColorBlend, ColorSweep, ColorLink und Support-Kommunikation. Die beschriebenen Verfahren sind in allen Sprachen gleich; örtliche gesetzliche Rechte bleiben bestehen. Kontakt: nicodextudio@gmail.com.
+ChromArcade wird von Nicolas Dechavanne, einem selbstständigen Entwickler mit Sitz in Frankreich, betrieben. Er ist für die von uns verarbeiteten personenbezogenen Daten verantwortlich. Diese Erklärung gilt für ChromArcade, ColorFocus, ColorBlend, ColorSweep, ColorLink, ColorRise und Support-Kommunikation. Die beschriebenen Verfahren sind in allen Sprachen gleich; örtliche gesetzliche Rechte bleiben bestehen. Kontakt: support@nicodextudio.com.
 
 2. Spieldaten auf Ihrem Gerät
 
-Ein Konto ist nicht erforderlich. Die Spiele laufen lokal. ColorSpot und ColorBlend speichern Bestleistungen und Rekorde im Gerätespeicher der App; ColorSweep und ColorLink halten die laufende Partie im Arbeitsspeicher des Geräts, auch beim Spielen gegen den lokal auf dem Gerät ausgeführten Computergegner von ColorLink. Wir betreiben keinen Server, der Ihre Spielstände empfängt. Zwei Personen spielen auf einem Gerät; Online-Mehrspieler und Kontosynchronisierung sind nicht vorhanden. Apple-Gerätesicherungen können je nach Ihren Einstellungen lokale App-Daten enthalten.
+Ein Konto ist nicht erforderlich. Die Spiele laufen lokal. ColorFocus und ColorBlend speichern Bestleistungen und Rekorde im Gerätespeicher der App; ColorSweep und ColorLink halten die laufende Partie im Arbeitsspeicher des Geräts, auch beim Spielen gegen den lokal auf dem Gerät ausgeführten Computergegner von ColorLink. Wir betreiben keinen Server, der Ihre Spielstände empfängt. Zwei Personen spielen auf einem Gerät; Online-Mehrspieler und Kontosynchronisierung sind nicht vorhanden. Apple-Gerätesicherungen können je nach Ihren Einstellungen lokale App-Daten enthalten. ColorRise speichert außerdem Ihre größte erreichte Höhe lokal auf Ihrem Gerät.
 
 3. Werbung und Ihre Auswahlmöglichkeiten
 
 Wenn Werbung aktiviert ist, verwenden die Startbildschirme Google AdMob und die Google User Messaging Platform für die jeweils erforderlichen Datenschutzentscheidungen. Unsere Anfragen verlangen ausdrücklich nicht personalisierte Anzeigen ohne interessenbezogene Ausrichtung. Das bedeutet nicht, dass keine personenbezogenen Daten verarbeitet werden: Das SDK verarbeitet Netzwerk-/IP-Informationen, Geräte- oder App-Kennungen, Anzeigenaufrufe und Interaktionen sowie Diagnose- und Leistungsdaten für Auslieferung, Häufigkeitsbegrenzung, Messung und Betrugsprävention. IP-Daten können einen ungefähren Standort erkennen lassen. Die konkrete Verarbeitung hängt von Region, Berechtigungen und Ihren Entscheidungen ab.
 
-Wir verlangen weder Apples App-Tracking-Transparency-Erlaubnis noch Zugriff auf genauen Standort, Kontakte, Fotos, Kamera oder Mikrofon. Auch nicht personalisierte Werbung kann eine Einwilligung für Kennungen oder Speicherzugriffe erfordern. Die geltenden Datenschutzhinweise und Auswahlmöglichkeiten steuern Anzeigenanfragen. Öffnen Sie, soweit verfügbar, „Privacy choices“ auf einem Startbildschirm, um Ihre Einwilligung zu prüfen oder zu widerrufen. Ohne Werbung bleiben die Spiele nutzbar; ein Widerruf berührt frühere rechtmäßige Verarbeitung nicht.
+Wir verlangen weder Apples App-Tracking-Transparency-Erlaubnis noch Zugriff auf genauen Standort, Kontakte, Fotos, Kamera oder Mikrofon. Auch nicht personalisierte Werbung kann eine Einwilligung für Kennungen oder Speicherzugriffe erfordern. Die geltenden Datenschutzhinweise und Auswahlmöglichkeiten steuern Anzeigenanfragen. Öffnen Sie, soweit verfügbar, „About“ > „Privacy choices“ auf dem ChromArcade-Startbildschirm, um Ihre Einwilligung zu prüfen oder zu widerrufen. Ohne Werbung bleiben die Spiele nutzbar; ein Widerruf berührt frühere rechtmäßige Verarbeitung nicht.
 
 4. Support-Daten
 
-Wenn Sie nicodextudio@gmail.com eine E-Mail senden, erhalten wir Ihre Absenderadresse, Nachricht und freiwillig beigefügte Anhänge. Wir verwenden diese Angaben zur Antwort und Fehleruntersuchung. Gmail verarbeitet die Kommunikation nach den geltenden Google-Bedingungen. Angaben sind freiwillig; ohne ausreichende Informationen können wir möglicherweise nicht antworten oder das Problem lösen. Senden Sie keine Passwörter oder unnötigen sensiblen Daten.
+Wenn Sie support@nicodextudio.com eine E-Mail senden, erhalten wir Ihre Absenderadresse, Nachricht und freiwillig beigefügte Anhänge. Wir verwenden diese Angaben zur Antwort und Fehleruntersuchung. Angaben sind freiwillig; ohne ausreichende Informationen können wir möglicherweise nicht antworten oder das Problem lösen. Senden Sie keine Passwörter oder unnötigen sensiblen Daten.
 
 5. Zwecke und Rechtsgrundlagen
 
@@ -28,7 +28,7 @@ Bei Daten in unserer Verantwortung stützen wir uns auf unser berechtigtes Inter
 
 6. Empfänger und internationale Verarbeitung
 
-Google verarbeitet Werbe- und Einwilligungsinformationen. Gegebenenfalls eingesetzte Werbepartner werden in den geltenden Datenschutzauswahlmöglichkeiten genannt. Google Gmail verarbeitet Support-E-Mails. Daten können außerdem bei gesetzlicher Verpflichtung oder zur notwendigen Rechtsverfolgung weitergegeben werden. Wir veröffentlichen weder Support-Nachrichten noch Spielrekorde.
+Google verarbeitet Werbe- und Einwilligungsinformationen. Gegebenenfalls eingesetzte Werbepartner werden in den geltenden Datenschutzauswahlmöglichkeiten genannt. Unser E-Mail-Anbieter verarbeitet Support-Anfragen per E-Mail. Daten können außerdem bei gesetzlicher Verpflichtung oder zur notwendigen Rechtsverfolgung weitergegeben werden. Wir veröffentlichen weder Support-Nachrichten noch Spielrekorde.
 
 Anbieter können Daten außerhalb Frankreichs oder Ihres Landes, auch in den USA, verarbeiten. Googles Informationen zu Datenschutz und Übermittlungen sind unten verlinkt. Soweit anwendbar, benötigen internationale Übermittlungen einen zulässigen Mechanismus, etwa einen einschlägigen Angemessenheitsbeschluss oder vertragliche Garantien, sowie zusätzliche örtlich vorgeschriebene Informationen oder Einwilligungen. Kontaktieren Sie uns zu Empfängern, Zielländern und Garantien Ihres Anliegens sowie zum Erhalt verfügbarer Kopien.
 
@@ -40,7 +40,7 @@ Lokale Rekorde bleiben bis zur Löschung der App-Daten gespeichert. Eine Deinsta
 
 8. Ihre Rechte ausüben
 
-Schreiben Sie an nicodextudio@gmail.com, wenn Sie Auskunft, Berichtigung, Löschung, eine übertragbare Kopie, Einschränkung, Widerspruch, Einwilligungswiderruf, Werbewiderspruch oder eine Datenschutzbeschwerde wünschen. Rechte hängen vom geltenden Recht ab und können Ausnahmen haben. Zur Prüfung von Identität und Vertretungsbefugnis fordern wir nur angemessene notwendige Angaben an und antworten fristgerecht. Anfragen sind normalerweise kostenlos; gesetzliche Ausnahmen erläutern wir. Bevollmächtigte können handeln, soweit das Gesetz es erlaubt. Ein Rechtsbehelf gegen eine Ablehnung ist möglich, wenn vorgesehen. Geschützte Rechte auszuüben führt zu keiner Diskriminierung. Falls nötig helfen wir, den verantwortlichen Anbieter festzustellen.
+Schreiben Sie an support@nicodextudio.com, wenn Sie Auskunft, Berichtigung, Löschung, eine übertragbare Kopie, Einschränkung, Widerspruch, Einwilligungswiderruf, Werbewiderspruch oder eine Datenschutzbeschwerde wünschen. Rechte hängen vom geltenden Recht ab und können Ausnahmen haben. Zur Prüfung von Identität und Vertretungsbefugnis fordern wir nur angemessene notwendige Angaben an und antworten fristgerecht. Anfragen sind normalerweise kostenlos; gesetzliche Ausnahmen erläutern wir. Bevollmächtigte können handeln, soweit das Gesetz es erlaubt. Ein Rechtsbehelf gegen eine Ablehnung ist möglich, wenn vorgesehen. Geschützte Rechte auszuüben führt zu keiner Diskriminierung. Falls nötig helfen wir, den verantwortlichen Anbieter festzustellen.
 
 9. Regionale Informationen
 
@@ -54,7 +54,7 @@ Andere Orte: Örtliche Rechte und zwingende Schutzvorschriften bleiben bestehen.
 
 10. Minderjährige, Änderungen und Kontakt
 
-ChromArcade richtet sich an ein allgemeines Publikum und nicht speziell an Kinder. Gesetzlicher Minderjährigenschutz bleibt hiervon unberührt. Vermuten Sie, dass uns Daten eines Kindes übermittelt wurden, kontaktieren Sie nicodextudio@gmail.com, damit wir den Fall prüfen und bearbeiten können. Bei Änderungen unserer Verfahren aktualisieren wir diese Erklärung und informieren zusätzlich oder holen neue Einwilligungen ein, wenn erforderlich. Das obige Datum bezeichnet diese Fassung.
+ChromArcade richtet sich an ein allgemeines Publikum und nicht speziell an Kinder. Gesetzlicher Minderjährigenschutz bleibt hiervon unberührt. Vermuten Sie, dass uns Daten eines Kindes übermittelt wurden, kontaktieren Sie support@nicodextudio.com, damit wir den Fall prüfen und bearbeiten können. Bei Änderungen unserer Verfahren aktualisieren wir diese Erklärung und informieren zusätzlich oder holen neue Einwilligungen ein, wenn erforderlich. Das obige Datum bezeichnet diese Fassung.
 
 Informationen der Anbieter und französische Aufsichtsbehörde
 
