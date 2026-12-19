@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "updated": "2026-12-08",
+  "operator": "Nicolas Dechavanne",
+  "contact": "support@nicodextudio.com",
+  "sectionOrder": [
+    "scope",
+    "local",
+    "ads",
+    "support",
+    "purposes",
+    "sharing",
+    "retention",
+    "rights",
+    "regional",
+    "children"
+  ],
+  "locales": {
+    "en": {
+      "language": "English",
+      "title": "ChromArcade Privacy Policy",
+      "updated": "Last updated: 8 December 2026",
+      "contactLabel": "Privacy and support contact",
+      "linksLabel": "Provider information and French supervisory authority",
+      "sections": {
+        "scope": [
+          "Who is responsible",
+          "ChromArcade is operated by {{operator}}, an individual developer based in France and the controller for the personal information we handle. This policy covers ChromArcade, ColorFocus, ColorBlend, ColorSweep, ColorLink, ColorRise, and support communications. The same practices apply in every language; local legal rights remain applicable. Contact: {{contact}}."
+        ],
+        "local": [
+          "Game data on your device",
+          "No account is required. Games run locally. ColorFocus and ColorBlend store high scores and records in the app’s device storage; ColorSweep and ColorLink hold the current match in device memory, including matches against ColorLink’s on-device computer opponent. We do not operate a server receiving your game scores. Two-player play uses one device; there is no online multiplayer or account synchronization. Apple device backups can include local app data according to your settings. ColorRise also saves your best height locally on your device."
+        ],
+        "ads": [
+          "Advertising and your choices",
+          "When advertising is enabled, welcome screens use Google AdMob and Google User Messaging Platform for applicable privacy choices. Our ad requests explicitly request non-personalized ads, without interest-based targeting. This does not mean no personal information is processed: the SDK processes network/IP information, device or app identifiers, ad impressions and interactions, and diagnostics/performance information for delivery, frequency limits, measurement and fraud prevention. IP information can reveal approximate location. The exact processing depends on your region, permissions and choices.\n\nWe do not request Apple’s App Tracking Transparency permission or access to precise location, contacts, photos, camera or microphone. Non-personalized advertising can still require consent for identifiers or storage. Applicable privacy messages and controls govern ad requests. When available, open About > Privacy choices from the ChromArcade home screen to review or withdraw consent. Games remain playable if ads cannot be shown; withdrawal does not invalidate earlier lawful processing."
+        ],
+        "support": [
+          "Support information",
+          "If you email {{contact}}, we receive your sender address, message, and any attachments you provide. We use them to respond and investigate your issue. Providing support information is voluntary, but without sufficient details we may be unable to answer or resolve the issue. Avoid sending passwords or unnecessary sensitive information."
+        ],
+        "purposes": [
+          "Purposes and legal grounds",
+          "For information under our control, we rely on our legitimate interest in responding to support and troubleshooting, subject to your rights; legal obligations for required records and rights requests; and consent where required for advertising-related processing or device storage/access. We do not make advertising consent a condition of playing. We do not use support correspondence for marketing or decisions with legal or similarly significant effects made solely by automated means. Additional uses require an appropriate legal basis and updated notice."
+        ],
+        "sharing": [
+          "Recipients and international processing",
+          "Google processes advertising and consent information; advertising partners, where used, are identified in the applicable privacy controls. Our email provider processes support messages. Information can also be disclosed where law requires it or for necessary legal claims. We do not publish your support messages or game records.\n\nProviders can process information outside France or your country, including in the United States. Google’s privacy and transfer information is linked below. Where applicable, international transfers require an authorized mechanism, such as a relevant adequacy decision or contractual safeguards, and any additional local disclosures or consent. Contact us for the relevant recipients, destinations and safeguards for your request, including how to obtain available copies."
+        ],
+        "retention": [
+          "How long information is kept",
+          "Ordinary support correspondence is retained for up to 12 months after the issue is resolved, then deleted. Specific records can be kept longer where necessary for legal obligations or claims, with restricted access. Minimal records of privacy requests and responses are kept for at least 24 months where applicable law requires this; that does not automatically require retaining the entire email thread.\n\nLocal scores remain until app data is removed. Deleting the app removes data from that installation; Apple backups may restore it. Advertising and consent records have separate retention periods determined by the applicable providers and purposes; the support-email period does not apply to them. Provider backups follow their deletion schedules. Uninstalling the app does not itself erase information already held by providers."
+        ],
+        "rights": [
+          "How to exercise your rights",
+          "Email {{contact}} to ask about access, correction, deletion, a portable copy, restriction, objection, withdrawal of consent, advertising opt-outs, or a privacy complaint. These rights depend on the applicable law and can have exceptions. We request only proportionate information needed to verify identity and authority, and respond within the applicable deadline. Requests normally carry no fee; lawful exceptions will be explained. Authorized agents may act where the law permits. You may appeal a refusal where a right of appeal applies. We will not discriminate against you for exercising protected rights. We will help identify the responsible provider where relevant."
+        ],
+        "regional": [
+          "Regional information",
+          "EEA, UK and Switzerland: applicable rights include access, correction, erasure, restriction, portability, objection and withdrawal of consent. You may complain to your competent authority; in France this is CNIL.\n\nUnited States: where state privacy laws apply to us, rights may include knowing/accessing, correcting, deleting, portability and opting out of sale, sharing or targeted advertising. Non-personalized advertising disclosures can still fall within regulated definitions. Use privacy controls or email us; authorized-agent and appeal rights apply where provided by law.\n\nCanada and Brazil: applicable rights may include access, correction, deletion, information about sharing, withdrawal of consent and, where provided by law, portability or review of automated decisions. You may contact the competent privacy authority.\n\nOther locations: applicable local rights and required protections remain available. Translations do not change your statutory rights or authorize processing otherwise prohibited by local law."
+        ],
+        "children": [
+          "Children, changes and contact",
+          "ChromArcade is for a general audience and is not specifically directed to children. This description does not remove legal protections for minors. If you believe a child’s personal information has been provided to us, contact {{contact}} so we can investigate and address it. We update this policy when practices change and provide additional notice or seek new consent when required. The date above identifies this version."
+        ]
+      }
+    },
+    "fr": {
+      "language": "Français",
+      "title": "Politique de confidentialité de ChromArcade",
+      "updated": "Dernière mise à jour : 8 décembre 2026",
+      "contactLabel": "Contact pour la confidentialité et l’assistance",
+      "linksLabel": "Informations des prestataires et autorité française de contrôle",
+      "sections": {
+        "scope": [
+          "Responsable du traitement",
+          "ChromArcade est exploité par {{operator}}, développeur indépendant établi en France et responsable des données personnelles que nous traitons. Cette politique couvre ChromArcade, ColorFocus, ColorBlend, ColorSweep, ColorLink, ColorRise et les échanges avec l’assistance. Les pratiques décrites sont identiques dans toutes les langues ; les droits prévus par la législation locale restent applicables. Contact : {{contact}}."
+        ],
+        "local": [
+          "Données de jeu sur votre appareil",
+          "Aucun compte n’est nécessaire. Les jeux fonctionnent localement. ColorFocus et ColorBlend enregistrent les meilleurs scores et records dans l’espace de stockage de l’application ; ColorSweep et ColorLink conservent la partie en cours dans la mémoire de l’appareil, y compris les parties contre l’adversaire informatique de ColorLink exécuté sur l’appareil. Nous n’exploitons pas de serveur recevant vos scores. Le mode à deux joueurs utilise un seul appareil ; il n’existe ni jeu multijoueur en ligne ni synchronisation de comptes. Les sauvegardes Apple peuvent inclure les données locales de l’application selon vos réglages. ColorRise enregistre également votre meilleure hauteur localement sur votre appareil."
+        ],
+        "ads": [
+          "Publicité et choix de confidentialité",
+          "Lorsque la publicité est activée, les écrans d’accueil utilisent Google AdMob et la plateforme Google User Messaging Platform pour les choix de confidentialité applicables. Nos requêtes demandent explicitement des publicités non personnalisées, sans ciblage fondé sur les centres d’intérêt. Cela ne signifie pas qu’aucune donnée personnelle n’est traitée : le SDK traite des informations de réseau et d’adresse IP, des identifiants d’appareil ou d’application, les impressions et interactions publicitaires, ainsi que des données de diagnostic et de performance pour diffuser les publicités, limiter leur fréquence, mesurer leur efficacité et prévenir la fraude. L’adresse IP peut révéler une localisation approximative. Le traitement exact dépend de votre région, de vos autorisations et de vos choix.\n\nNous ne demandons ni l’autorisation App Tracking Transparency d’Apple ni l’accès à votre position précise, à vos contacts, photos, caméra ou microphone. La publicité non personnalisée peut néanmoins nécessiter un consentement pour les identifiants ou le stockage. Les messages et contrôles de confidentialité applicables encadrent les requêtes publicitaires. Lorsqu’il est disponible, ouvrez « About » > « Privacy choices » depuis l’écran d’accueil de ChromArcade pour consulter ou retirer votre consentement. Les jeux restent accessibles si aucune publicité ne peut être affichée ; le retrait ne remet pas en cause les traitements antérieurs licites."
+        ],
+        "support": [
+          "Informations transmises à l’assistance",
+          "Si vous écrivez à {{contact}}, nous recevons votre adresse d’expéditeur, votre message et les pièces jointes que vous fournissez. Nous les utilisons pour répondre et examiner votre problème. La transmission est facultative, mais des informations insuffisantes peuvent nous empêcher de répondre ou de résoudre le problème. Évitez les mots de passe et les informations sensibles inutiles."
+        ],
+        "purposes": [
+          "Finalités et bases légales",
+          "Pour les informations sous notre responsabilité, nous nous fondons sur notre intérêt légitime à répondre aux demandes d’assistance et à résoudre les problèmes, sous réserve de vos droits ; sur nos obligations légales pour les registres et demandes d’exercice des droits ; et sur le consentement lorsqu’il est requis pour la publicité ou l’accès au stockage de l’appareil. Le consentement publicitaire ne conditionne pas l’accès aux jeux. Nous n’utilisons pas les échanges d’assistance à des fins commerciales ni pour prendre des décisions entièrement automatisées produisant des effets juridiques ou comparables significatifs. Tout usage supplémentaire nécessite une base légale appropriée et une information mise à jour."
+        ],
+        "sharing": [
+          "Destinataires et traitements internationaux",
+          "Google traite les informations publicitaires et de consentement ; les partenaires publicitaires éventuellement utilisés sont identifiés dans les contrôles de confidentialité applicables. Notre fournisseur de messagerie traite les courriels d’assistance. Des informations peuvent également être communiquées lorsque la loi l’impose ou pour la défense nécessaire de droits en justice. Nous ne publions ni vos messages d’assistance ni vos records de jeu.\n\nLes prestataires peuvent traiter des informations hors de France ou de votre pays, notamment aux États-Unis. Les informations de Google sur la confidentialité et les transferts figurent dans les liens ci-dessous. Le cas échéant, les transferts internationaux nécessitent un mécanisme autorisé, comme une décision d’adéquation applicable ou des garanties contractuelles, ainsi que les informations ou consentements locaux supplémentaires requis. Contactez-nous pour connaître les destinataires, destinations et garanties concernant votre demande et les modalités d’obtention des copies disponibles."
+        ],
+        "retention": [
+          "Durées de conservation",
+          "Les échanges d’assistance ordinaires sont conservés au maximum 12 mois après la résolution du problème, puis supprimés. Certains documents peuvent être conservés plus longtemps si des obligations légales ou un contentieux le nécessitent, avec un accès restreint. Un registre minimal des demandes relatives à la confidentialité et des réponses est conservé pendant au moins 24 mois lorsque la législation applicable l’exige ; cela n’impose pas automatiquement de conserver toute la conversation.\n\nLes scores locaux restent enregistrés jusqu’à la suppression des données de l’application. La désinstallation supprime les données de cette installation ; les sauvegardes Apple peuvent les restaurer. Les données publicitaires et de consentement ont leurs propres durées, déterminées selon les prestataires et les finalités ; la durée applicable à l’assistance ne leur est pas étendue. Les sauvegardes des prestataires suivent leurs calendriers de suppression. Désinstaller l’application n’efface pas à lui seul les données déjà détenues par les prestataires."
+        ],
+        "rights": [
+          "Exercer vos droits",
+          "Écrivez à {{contact}} pour demander l’accès, la rectification, l’effacement, une copie portable, la limitation, l’opposition, le retrait du consentement, les choix publicitaires ou pour formuler une réclamation. Ces droits dépendent de la loi applicable et peuvent comporter des exceptions. Nous ne demandons que les informations proportionnées nécessaires à la vérification de l’identité et du mandat, et répondons dans les délais applicables. Les demandes sont normalement gratuites ; toute exception légale sera expliquée. Un mandataire autorisé peut agir lorsque la loi le permet. Vous pouvez contester un refus lorsqu’un recours est prévu. Nous ne vous discriminons pas pour l’exercice de droits protégés. Nous vous aidons à identifier le prestataire responsable si nécessaire."
+        ],
+        "regional": [
+          "Informations régionales",
+          "EEE, Royaume-Uni et Suisse : les droits applicables comprennent l’accès, la rectification, l’effacement, la limitation, la portabilité, l’opposition et le retrait du consentement. Vous pouvez saisir l’autorité compétente ; en France, il s’agit de la CNIL.\n\nÉtats-Unis : lorsque les lois étatiques nous sont applicables, les droits peuvent comprendre l’information et l’accès, la rectification, l’effacement, la portabilité et le refus de la vente, du partage ou de la publicité ciblée. Les transmissions liées à la publicité non personnalisée peuvent néanmoins relever de définitions réglementées. Utilisez les contrôles de confidentialité ou contactez-nous ; les droits de représentation et de recours s’appliquent lorsque la loi les prévoit.\n\nCanada et Brésil : les droits applicables peuvent comprendre l’accès, la rectification, l’effacement, l’information sur le partage, le retrait du consentement et, selon la loi, la portabilité ou le réexamen de décisions automatisées. Vous pouvez saisir l’autorité compétente.\n\nAutres pays : les droits locaux et protections obligatoires restent applicables. Une traduction ne modifie pas vos droits légaux et n’autorise pas un traitement interdit localement."
+        ],
+        "children": [
+          "Mineurs, modifications et contact",
+          "ChromArcade s’adresse au grand public et ne vise pas spécifiquement les enfants. Cette description ne supprime pas les protections légales des mineurs. Si vous pensez que des données d’un enfant nous ont été transmises, contactez {{contact}} afin que nous puissions examiner la situation et y donner suite. Nous actualisons cette politique lorsque nos pratiques changent et fournissons une information supplémentaire ou recueillons un nouveau consentement lorsque cela est requis. La date ci-dessus identifie cette version."
+        ]
+      }
+    },
+    "de": {
+      "language": "Deutsch",
+      "title": "Datenschutzerklärung für ChromArcade",
+      "updated": "Stand: 8. Dezember 2026",
+      "contactLabel": "Kontakt für Datenschutz und Support",
+      "linksLabel": "Informationen der Anbieter und französische Aufsichtsbehörde",
+      "sections": {
+        "scope": [
+          "Verantwortlicher",
+          "ChromArcade wird von {{operator}}, einem selbstständigen Entwickler mit Sitz in Frankreich, betrieben. Er ist für die von uns verarbeiteten personenbezogenen Daten verantwortlich. Diese Erklärung gilt für ChromArcade, ColorFocus, ColorBlend, ColorSweep, ColorLink, ColorRise und Support-Kommunikation. Die beschriebenen Verfahren sind in allen Sprachen gleich; örtliche gesetzliche Rechte bleiben bestehen. Kontakt: {{contact}}."
+        ],
+        "local": [
+          "Spieldaten auf Ihrem Gerät",
+          "Ein Konto ist nicht erforderlich. Die Spiele laufen lokal. ColorFocus und ColorBlend speichern Bestleistungen und Rekorde im Gerätespeicher der App; ColorSweep und ColorLink halten die laufende Partie im Arbeitsspeicher des Geräts, auch beim Spielen gegen den lokal auf dem Gerät ausgeführten Computergegner von ColorLink. Wir betreiben keinen Server, der Ihre Spielstände empfängt. Zwei Personen spielen auf einem Gerät; Online-Mehrspieler und Kontosynchronisierung sind nicht vorhanden. Apple-Gerätesicherungen können je nach Ihren Einstellungen lokale App-Daten enthalten. ColorRise speichert außerdem Ihre größte erreichte Höhe lokal auf Ihrem Gerät."
+        ],
+        "ads": [
+          "Werbung und Ihre Auswahlmöglichkeiten",
+          "Wenn Werbung aktiviert ist, verwenden die Startbildschirme Google AdMob und die Google User Messaging Platform für die jeweils erforderlichen Datenschutzentscheidungen. Unsere Anfragen verlangen ausdrücklich nicht personalisierte Anzeigen ohne interessenbezogene Ausrichtung. Das bedeutet nicht, dass keine personenbezogenen Daten verarbeitet werden: Das SDK verarbeitet Netzwerk-/IP-Informationen, Geräte- oder App-Kennungen, Anzeigenaufrufe und Interaktionen sowie Diagnose- und Leistungsdaten für Auslieferung, Häufigkeitsbegrenzung, Messung und Betrugsprävention. IP-Daten können einen ungefähren Standort erkennen lassen. Die konkrete Verarbeitung hängt von Region, Berechtigungen und Ihren Entscheidungen ab.\n\nWir verlangen weder Apples App-Tracking-Transparency-Erlaubnis noch Zugriff auf genauen Standort, Kontakte, Fotos, Kamera oder Mikrofon. Auch nicht personalisierte Werbung kann eine Einwilligung für Kennungen oder Speicherzugriffe erfordern. Die geltenden Datenschutzhinweise und Auswahlmöglichkeiten steuern Anzeigenanfragen. Öffnen Sie, soweit verfügbar, „About“ > „Privacy choices“ auf dem ChromArcade-Startbildschirm, um Ihre Einwilligung zu prüfen oder zu widerrufen. Ohne Werbung bleiben die Spiele nutzbar; ein Widerruf berührt frühere rechtmäßige Verarbeitung nicht."
+        ],
+        "support": [
+          "Support-Daten",
+          "Wenn Sie {{contact}} eine E-Mail senden, erhalten wir Ihre Absenderadresse, Nachricht und freiwillig beigefügte Anhänge. Wir verwenden diese Angaben zur Antwort und Fehleruntersuchung. Angaben sind freiwillig; ohne ausreichende Informationen können wir möglicherweise nicht antworten oder das Problem lösen. Senden Sie keine Passwörter oder unnötigen sensiblen Daten."
+        ],
+        "purposes": [
+          "Zwecke und Rechtsgrundlagen",
+          "Bei Daten in unserer Verantwortung stützen wir uns auf unser berechtigtes Interesse, Support-Anfragen zu beantworten und Probleme zu beheben, unter Wahrung Ihrer Rechte; auf gesetzliche Pflichten für erforderliche Nachweise und Betroffenenanfragen; sowie auf Einwilligung, soweit sie für Werbung oder Gerätespeicherung/-zugriff erforderlich ist. Werbeeinwilligung ist keine Spielvoraussetzung. Support-Nachrichten verwenden wir weder für Marketing noch für ausschließlich automatisierte Entscheidungen mit rechtlicher oder ähnlich erheblicher Wirkung. Weitere Nutzungen erfordern eine passende Rechtsgrundlage und aktualisierte Information."
+        ],
+        "sharing": [
+          "Empfänger und internationale Verarbeitung",
+          "Google verarbeitet Werbe- und Einwilligungsinformationen. Gegebenenfalls eingesetzte Werbepartner werden in den geltenden Datenschutzauswahlmöglichkeiten genannt. Unser E-Mail-Anbieter verarbeitet Support-Anfragen per E-Mail. Daten können außerdem bei gesetzlicher Verpflichtung oder zur notwendigen Rechtsverfolgung weitergegeben werden. Wir veröffentlichen weder Support-Nachrichten noch Spielrekorde.\n\nAnbieter können Daten außerhalb Frankreichs oder Ihres Landes, auch in den USA, verarbeiten. Googles Informationen zu Datenschutz und Übermittlungen sind unten verlinkt. Soweit anwendbar, benötigen internationale Übermittlungen einen zulässigen Mechanismus, etwa einen einschlägigen Angemessenheitsbeschluss oder vertragliche Garantien, sowie zusätzliche örtlich vorgeschriebene Informationen oder Einwilligungen. Kontaktieren Sie uns zu Empfängern, Zielländern und Garantien Ihres Anliegens sowie zum Erhalt verfügbarer Kopien."
+        ],
+        "retention": [
+          "Speicherdauer",
+          "Gewöhnliche Support-Kommunikation wird höchstens 12 Monate nach Lösung des Problems aufbewahrt und dann gelöscht. Einzelne Nachweise können bei notwendigen gesetzlichen Pflichten oder Rechtsansprüchen länger und mit beschränktem Zugriff gespeichert werden. Minimale Aufzeichnungen über Datenschutzanfragen und Antworten werden mindestens 24 Monate aufbewahrt, wenn anwendbares Recht dies verlangt; nicht automatisch der gesamte E-Mail-Verlauf.\n\nLokale Rekorde bleiben bis zur Löschung der App-Daten gespeichert. Eine Deinstallation entfernt Daten dieser Installation; Apple-Sicherungen können sie wiederherstellen. Werbe- und Einwilligungsdaten haben getrennte, von Anbieter und Zweck bestimmte Aufbewahrungsfristen; die Support-Frist gilt dafür nicht. Sicherungskopien der Anbieter folgen deren Löschplänen. Eine Deinstallation löscht nicht von selbst bereits bei Anbietern vorhandene Daten."
+        ],
+        "rights": [
+          "Ihre Rechte ausüben",
+          "Schreiben Sie an {{contact}}, wenn Sie Auskunft, Berichtigung, Löschung, eine übertragbare Kopie, Einschränkung, Widerspruch, Einwilligungswiderruf, Werbewiderspruch oder eine Datenschutzbeschwerde wünschen. Rechte hängen vom geltenden Recht ab und können Ausnahmen haben. Zur Prüfung von Identität und Vertretungsbefugnis fordern wir nur angemessene notwendige Angaben an und antworten fristgerecht. Anfragen sind normalerweise kostenlos; gesetzliche Ausnahmen erläutern wir. Bevollmächtigte können handeln, soweit das Gesetz es erlaubt. Ein Rechtsbehelf gegen eine Ablehnung ist möglich, wenn vorgesehen. Geschützte Rechte auszuüben führt zu keiner Diskriminierung. Falls nötig helfen wir, den verantwortlichen Anbieter festzustellen."
+        ],
+        "regional": [
+          "Regionale Informationen",
+          "EWR, Vereinigtes Königreich und Schweiz: Anwendbare Rechte umfassen Auskunft, Berichtigung, Löschung, Einschränkung, Übertragbarkeit, Widerspruch und Widerruf. Sie können sich bei Ihrer zuständigen Behörde beschweren; in Frankreich ist dies die CNIL.\n\nUSA: Soweit einzelstaatliche Gesetze auf uns zutreffen, können Rechte auf Information/Auskunft, Berichtigung, Löschung, Übertragbarkeit und Ablehnung von Verkauf, Weitergabe oder zielgerichteter Werbung bestehen. Auch Offenlegungen bei nicht personalisierter Werbung können unter gesetzliche Definitionen fallen. Nutzen Sie die Datenschutzauswahl oder schreiben Sie uns; Vertretungs- und Beschwerderechte gelten, soweit gesetzlich vorgesehen.\n\nKanada und Brasilien: Rechte können Auskunft, Berichtigung, Löschung, Informationen zur Weitergabe, Widerruf und gegebenenfalls Übertragbarkeit oder Überprüfung automatisierter Entscheidungen umfassen. Sie können sich an die zuständige Datenschutzbehörde wenden.\n\nAndere Orte: Örtliche Rechte und zwingende Schutzvorschriften bleiben bestehen. Übersetzungen ändern keine gesetzlichen Rechte und erlauben keine örtlich verbotene Verarbeitung."
+        ],
+        "children": [
+          "Minderjährige, Änderungen und Kontakt",
+          "ChromArcade richtet sich an ein allgemeines Publikum und nicht speziell an Kinder. Gesetzlicher Minderjährigenschutz bleibt hiervon unberührt. Vermuten Sie, dass uns Daten eines Kindes übermittelt wurden, kontaktieren Sie {{contact}}, damit wir den Fall prüfen und bearbeiten können. Bei Änderungen unserer Verfahren aktualisieren wir diese Erklärung und informieren zusätzlich oder holen neue Einwilligungen ein, wenn erforderlich. Das obige Datum bezeichnet diese Fassung."
+        ]
+      }
+    },
+    "es": {
+      "language": "Español",
+      "title": "Política de privacidad de ChromArcade",
+      "updated": "Última actualización: 8 de diciembre de 2026",
+      "contactLabel": "Contacto de privacidad y asistencia",
+      "linksLabel": "Información de los proveedores y autoridad francesa de control",
+      "sections": {
+        "scope": [
+          "Responsable del tratamiento",
+          "ChromArcade es operado por {{operator}}, desarrollador independiente establecido en Francia y responsable de la información personal que tratamos. Esta política abarca ChromArcade, ColorFocus, ColorBlend, ColorSweep, ColorLink, ColorRise y las comunicaciones de asistencia. Las prácticas son las mismas en todos los idiomas; siguen siendo aplicables los derechos establecidos por la legislación local. Contacto: {{contact}}."
+        ],
+        "local": [
+          "Datos del juego en su dispositivo",
+          "No se necesita una cuenta. Los juegos funcionan localmente. ColorFocus y ColorBlend guardan las mejores puntuaciones y récords en el almacenamiento de la aplicación; ColorSweep y ColorLink mantienen la partida actual en la memoria del dispositivo, incluidas las partidas contra el oponente informático de ColorLink que se ejecuta en el propio dispositivo. No operamos un servidor que reciba sus puntuaciones. Dos personas juegan en un único dispositivo; no hay multijugador en línea ni sincronización de cuentas. Las copias de seguridad de Apple pueden incluir datos locales según sus ajustes. ColorRise también guarda la mayor altura alcanzada de forma local en su dispositivo."
+        ],
+        "ads": [
+          "Publicidad y sus opciones",
+          "Cuando se activa la publicidad, las pantallas de bienvenida utilizan Google AdMob y Google User Messaging Platform para las opciones de privacidad pertinentes. Nuestras solicitudes piden expresamente anuncios no personalizados, sin segmentación basada en intereses. Esto no significa que no se traten datos personales: el SDK trata información de red/IP, identificadores del dispositivo o de la aplicación, impresiones e interacciones publicitarias y datos de diagnóstico y rendimiento para mostrar anuncios, limitar su frecuencia, medir resultados y prevenir fraudes. La IP puede revelar una ubicación aproximada. El tratamiento concreto depende de su región, permisos y decisiones.\n\nNo solicitamos el permiso App Tracking Transparency de Apple ni acceso a la ubicación precisa, contactos, fotos, cámara o micrófono. La publicidad no personalizada puede seguir necesitando consentimiento para identificadores o almacenamiento. Los mensajes y controles de privacidad aplicables regulan las solicitudes de anuncios. Cuando esté disponible, abra «About» > «Privacy choices» desde la pantalla de inicio de ChromArcade para revisar o retirar su consentimiento. Los juegos siguen siendo utilizables sin anuncios; la retirada no invalida el tratamiento lícito anterior."
+        ],
+        "support": [
+          "Información de asistencia",
+          "Si escribe a {{contact}}, recibimos su dirección de remitente, el mensaje y los archivos adjuntos que aporte. Los usamos para responder e investigar su problema. Facilitar información es voluntario, pero sin detalles suficientes quizá no podamos responder o resolver el problema. No envíe contraseñas ni información sensible innecesaria."
+        ],
+        "purposes": [
+          "Finalidades y bases jurídicas",
+          "Respecto de la información bajo nuestra responsabilidad, nos basamos en nuestro interés legítimo en responder y resolver problemas, respetando sus derechos; en obligaciones legales para registros y solicitudes de derechos; y en el consentimiento cuando sea necesario para la publicidad o el acceso/almacenamiento en el dispositivo. El consentimiento publicitario no es condición para jugar. No utilizamos los mensajes de asistencia para marketing ni para decisiones exclusivamente automatizadas con efectos jurídicos o similares significativos. Otros usos requieren una base jurídica adecuada y una información actualizada."
+        ],
+        "sharing": [
+          "Destinatarios y tratamiento internacional",
+          "Google trata la información publicitaria y de consentimiento; los posibles socios publicitarios se identifican en los controles de privacidad aplicables. Nuestro proveedor de correo electrónico procesa los mensajes de asistencia. También podemos comunicar información cuando la ley lo exija o sea necesario para reclamaciones legales. No publicamos sus mensajes ni sus récords.\n\nLos proveedores pueden tratar información fuera de Francia o de su país, incluidos los Estados Unidos. Los enlaces inferiores describen la privacidad y las transferencias de Google. Cuando corresponda, las transferencias internacionales requieren un mecanismo autorizado, como una decisión de adecuación pertinente o garantías contractuales, junto con la información o el consentimiento local adicional exigido. Contáctenos para conocer los destinatarios, destinos y garantías pertinentes para su solicitud y cómo obtener las copias disponibles."
+        ],
+        "retention": [
+          "Plazos de conservación",
+          "Conservamos la correspondencia ordinaria de asistencia hasta 12 meses después de resolver el problema y después la eliminamos. Determinados registros pueden conservarse más tiempo cuando sea necesario por obligaciones legales o reclamaciones, con acceso restringido. Conservamos registros mínimos de solicitudes de privacidad y respuestas durante al menos 24 meses cuando la legislación aplicable lo exige; esto no obliga automáticamente a guardar toda la conversación.\n\nLas puntuaciones locales permanecen hasta eliminar los datos de la aplicación. Desinstalarla elimina los datos de esa instalación; las copias de Apple pueden restaurarlos. Los registros publicitarios y de consentimiento tienen plazos independientes según proveedores y finalidades; no se les aplica el plazo de los correos de asistencia. Las copias de seguridad de los proveedores siguen sus calendarios de eliminación. Desinstalar no borra por sí solo la información ya recibida por los proveedores."
+        ],
+        "rights": [
+          "Cómo ejercer sus derechos",
+          "Escriba a {{contact}} para solicitar acceso, rectificación, eliminación, una copia portable, limitación, oposición, retirada del consentimiento, opciones publicitarias o presentar una reclamación. Los derechos dependen de la legislación aplicable y pueden tener excepciones. Solo pedimos información proporcionada y necesaria para verificar la identidad y la representación, y respondemos en el plazo aplicable. Normalmente las solicitudes son gratuitas; explicaremos cualquier excepción legal. Un representante autorizado puede actuar cuando lo permita la ley. Puede recurrir una denegación cuando exista ese derecho. No discriminamos por ejercer derechos protegidos. Ayudaremos a identificar al proveedor responsable cuando proceda."
+        ],
+        "regional": [
+          "Información regional",
+          "EEE, Reino Unido y Suiza: los derechos aplicables incluyen acceso, rectificación, supresión, limitación, portabilidad, oposición y retirada del consentimiento. Puede reclamar ante su autoridad competente; en Francia es la CNIL.\n\nEstados Unidos: cuando nos sean aplicables las leyes estatales, puede haber derechos a conocer/acceder, rectificar, eliminar, obtener portabilidad y rechazar la venta, el intercambio o la publicidad dirigida. Las comunicaciones de datos para anuncios no personalizados también pueden entrar en definiciones reguladas. Use los controles o escríbanos; los derechos de representación y recurso se aplican cuando los prevea la ley.\n\nCanadá y Brasil: puede haber derechos de acceso, rectificación, eliminación, información sobre cesiones, retirada del consentimiento y, cuando lo prevea la ley, portabilidad o revisión de decisiones automatizadas. Puede acudir a la autoridad de privacidad competente.\n\nOtros lugares: siguen disponibles los derechos locales y las protecciones obligatorias. Una traducción no modifica sus derechos legales ni autoriza tratamientos prohibidos localmente."
+        ],
+        "children": [
+          "Menores, cambios y contacto",
+          "ChromArcade se dirige al público general, no específicamente a niños. Esto no elimina la protección legal de los menores. Si cree que se nos ha facilitado información de un niño, contacte con {{contact}} para que podamos investigarlo y atender la situación. Actualizamos la política al cambiar nuestras prácticas y damos información adicional o solicitamos un nuevo consentimiento cuando sea necesario. La fecha superior identifica esta versión."
+        ]
+      }
+    },
+    "it": {
+      "language": "Italiano",
+      "title": "Informativa sulla privacy di ChromArcade",
+      "updated": "Ultimo aggiornamento: 8 dicembre 2026",
+      "contactLabel": "Contatto per privacy e assistenza",
+      "linksLabel": "Informazioni dei fornitori e autorità di controllo francese",
+      "sections": {
+        "scope": [
+          "Titolare del trattamento",
+          "ChromArcade è gestita da {{operator}}, sviluppatore indipendente con sede in Francia e titolare dei dati personali che trattiamo. Questa informativa riguarda ChromArcade, ColorFocus, ColorBlend, ColorSweep, ColorLink, ColorRise e le comunicazioni di assistenza. Le pratiche descritte sono identiche in tutte le lingue; restano applicabili i diritti previsti dalla legge locale. Contatto: {{contact}}."
+        ],
+        "local": [
+          "Dati di gioco sul dispositivo",
+          "Non è richiesto un account. I giochi funzionano localmente. ColorFocus e ColorBlend salvano punteggi migliori e record nello spazio dell’app sul dispositivo; ColorSweep e ColorLink mantengono la partita in corso nella memoria del dispositivo, comprese le partite contro l’avversario controllato dal computer di ColorLink, eseguito sul dispositivo stesso. Non gestiamo server che ricevono i punteggi. Due persone giocano sullo stesso dispositivo; non sono presenti multigiocatore online o sincronizzazione di account. I backup Apple possono includere i dati locali secondo le impostazioni del dispositivo. ColorRise salva inoltre l’altezza massima raggiunta localmente sul dispositivo."
+        ],
+        "ads": [
+          "Pubblicità e scelte disponibili",
+          "Quando la pubblicità è attiva, le schermate iniziali usano Google AdMob e Google User Messaging Platform per le scelte di privacy applicabili. Le richieste specificano esplicitamente annunci non personalizzati, senza targeting basato sugli interessi. Ciò non significa assenza di dati personali: l’SDK tratta informazioni di rete/IP, identificatori del dispositivo o dell’app, impressioni e interazioni pubblicitarie, dati diagnostici e prestazionali per erogazione, limiti di frequenza, misurazione e prevenzione delle frodi. L’IP può indicare una posizione approssimativa. Il trattamento concreto dipende da regione, autorizzazioni e scelte.\n\nNon richiediamo l’autorizzazione App Tracking Transparency di Apple né accesso a posizione precisa, contatti, foto, fotocamera o microfono. Anche gli annunci non personalizzati possono richiedere consenso per identificatori o memorizzazione. Messaggi e controlli applicabili regolano le richieste pubblicitarie. Se disponibile, aprire «About» > «Privacy choices» dalla schermata iniziale di ChromArcade per verificare o revocare il consenso. I giochi restano utilizzabili senza annunci; la revoca non invalida i trattamenti leciti precedenti."
+        ],
+        "support": [
+          "Informazioni per l’assistenza",
+          "Scrivendo a {{contact}}, ci comunicate indirizzo del mittente, messaggio ed eventuali allegati. Li usiamo per rispondere ed esaminare il problema. Fornire informazioni è facoltativo, ma senza dettagli sufficienti potremmo non riuscire a rispondere o risolvere il problema. Non inviate password o informazioni sensibili non necessarie."
+        ],
+        "purposes": [
+          "Finalità e basi giuridiche",
+          "Per i dati sotto la nostra responsabilità ci basiamo sull’interesse legittimo a rispondere e risolvere problemi, nel rispetto dei vostri diritti; sugli obblighi legali per registrazioni e richieste di diritti; e sul consenso ove richiesto per pubblicità o accesso/memorizzazione sul dispositivo. Il consenso pubblicitario non è una condizione per giocare. Non usiamo le comunicazioni di assistenza per marketing o decisioni esclusivamente automatizzate con effetti giuridici o analogamente significativi. Ulteriori utilizzi richiedono una base adeguata e un’informativa aggiornata."
+        ],
+        "sharing": [
+          "Destinatari e trattamenti internazionali",
+          "Google tratta informazioni pubblicitarie e di consenso; gli eventuali partner pubblicitari sono indicati nei controlli di privacy applicabili. Il nostro fornitore di posta elettronica tratta le email di assistenza. Le informazioni possono essere comunicate quando imposto dalla legge o necessario per azioni legali. Non pubblichiamo messaggi di assistenza o record di gioco.\n\nI fornitori possono trattare dati fuori dalla Francia o dal vostro paese, anche negli Stati Uniti. I link sotto riportano le informazioni Google sulla privacy e sui trasferimenti. Ove applicabile, i trasferimenti richiedono un meccanismo consentito, come una pertinente decisione di adeguatezza o garanzie contrattuali, oltre a ulteriori informazioni o consensi locali richiesti. Contattateci per conoscere destinatari, destinazioni e garanzie pertinenti alla vostra richiesta e come ottenere le copie disponibili."
+        ],
+        "retention": [
+          "Tempi di conservazione",
+          "La normale corrispondenza di assistenza viene conservata fino a 12 mesi dopo la risoluzione del problema, poi eliminata. Registrazioni specifiche possono essere conservate più a lungo quando necessario per obblighi legali o controversie, con accesso limitato. Conserviamo registrazioni minime delle richieste di privacy e delle risposte per almeno 24 mesi quando la legge applicabile lo richiede; non implica automaticamente conservare l’intera conversazione.\n\nI punteggi locali restano fino alla rimozione dei dati dell’app. La disinstallazione elimina i dati di quella installazione; i backup Apple possono ripristinarli. Dati pubblicitari e consensi hanno tempi separati secondo fornitori e finalità; il termine delle email di assistenza non si applica. I backup dei fornitori seguono le rispettive procedure di cancellazione. Disinstallare l’app non cancella da solo i dati già detenuti dai fornitori."
+        ],
+        "rights": [
+          "Esercizio dei diritti",
+          "Scrivete a {{contact}} per accesso, rettifica, cancellazione, copia portabile, limitazione, opposizione, revoca del consenso, scelte pubblicitarie o reclami. I diritti dipendono dalla legge applicabile e possono avere eccezioni. Chiediamo soltanto informazioni proporzionate necessarie a verificare identità e rappresentanza e rispondiamo nei termini applicabili. Le richieste sono normalmente gratuite; spiegheremo eventuali eccezioni legali. I rappresentanti autorizzati possono agire quando previsto. Potete contestare un rifiuto se esiste un diritto di ricorso. Non discriminiamo chi esercita diritti protetti. Se necessario, aiutiamo a individuare il fornitore responsabile."
+        ],
+        "regional": [
+          "Informazioni regionali",
+          "SEE, Regno Unito e Svizzera: i diritti applicabili comprendono accesso, rettifica, cancellazione, limitazione, portabilità, opposizione e revoca del consenso. Potete rivolgervi all’autorità competente; in Francia è la CNIL.\n\nStati Uniti: quando si applicano a noi leggi statali, i diritti possono includere conoscenza/accesso, correzione, cancellazione, portabilità e opposizione a vendita, condivisione o pubblicità mirata. Anche le comunicazioni per annunci non personalizzati possono rientrare in definizioni regolate. Usate i controlli o contattateci; rappresentanza e ricorso si applicano ove previsti.\n\nCanada e Brasile: i diritti possono includere accesso, correzione, cancellazione, informazioni sulla condivisione, revoca e, ove previsto, portabilità o riesame di decisioni automatizzate. Potete contattare l’autorità competente.\n\nAltri paesi: restano applicabili diritti locali e tutele obbligatorie. Le traduzioni non modificano diritti di legge né consentono trattamenti vietati localmente."
+        ],
+        "children": [
+          "Minori, modifiche e contatto",
+          "ChromArcade è destinata al pubblico generale e non specificamente ai bambini. Ciò non elimina le protezioni legali dei minori. Se ritenete che ci siano stati forniti dati di un bambino, contattate {{contact}} per consentirci di verificare e intervenire. Aggiorniamo l’informativa al mutare delle pratiche e forniamo ulteriori avvisi o richiediamo nuovi consensi quando necessario. La data sopra identifica la versione."
+        ]
+      }
+    },
+    "pt-BR": {
+      "language": "Português (Brasil)",
+      "title": "Política de Privacidade do ChromArcade",
+      "updated": "Última atualização: 8 de dezembro de 2026",
+      "contactLabel": "Contato para privacidade e suporte",
+      "linksLabel": "Informações dos fornecedores e autoridade francesa de proteção de dados",
+      "sections": {
+        "scope": [
+          "Responsável pelo tratamento",
+          "O ChromArcade é operado por {{operator}}, desenvolvedor independente estabelecido na França e controlador das informações pessoais que tratamos. Esta política abrange ChromArcade, ColorFocus, ColorBlend, ColorSweep, ColorLink, ColorRise e as comunicações de suporte. As práticas são as mesmas em todos os idiomas; os direitos previstos na legislação local continuam aplicáveis. Contato: {{contact}}."
+        ],
+        "local": [
+          "Dados de jogo no dispositivo",
+          "Não é necessário criar uma conta. Os jogos funcionam localmente. ColorFocus e ColorBlend armazenam melhores pontuações e recordes no espaço do aplicativo; ColorSweep e ColorLink mantêm a partida atual na memória do dispositivo, inclusive partidas contra o adversário controlado pelo computador do ColorLink, executado no próprio dispositivo. Não operamos um servidor que receba suas pontuações. O modo para duas pessoas usa um único dispositivo; não há multijogador online nem sincronização de contas. Os backups da Apple podem incluir dados locais conforme suas configurações. ColorRise também salva a maior altura alcançada localmente no seu dispositivo."
+        ],
+        "ads": [
+          "Publicidade e suas escolhas",
+          "Quando a publicidade está ativada, as telas iniciais usam Google AdMob e Google User Messaging Platform para as escolhas de privacidade aplicáveis. Nossas solicitações pedem expressamente anúncios não personalizados, sem segmentação por interesses. Isso não significa ausência de dados pessoais: o SDK trata informações de rede/IP, identificadores do dispositivo ou aplicativo, impressões e interações com anúncios e dados de diagnóstico/desempenho para exibição, limites de frequência, medição e prevenção de fraude. O IP pode indicar uma localização aproximada. O tratamento exato depende de sua região, permissões e escolhas.\n\nNão solicitamos a permissão App Tracking Transparency da Apple nem acesso à localização precisa, contatos, fotos, câmera ou microfone. Anúncios não personalizados ainda podem exigir consentimento para identificadores ou armazenamento. As mensagens e os controles de privacidade aplicáveis regulam as solicitações de anúncios. Quando disponível, abra “About” > “Privacy choices” na tela inicial do ChromArcade para revisar ou retirar seu consentimento. Os jogos continuam disponíveis sem anúncios; a retirada não invalida tratamentos anteriores lícitos."
+        ],
+        "support": [
+          "Informações de suporte",
+          "Ao enviar um email para {{contact}}, recebemos seu endereço de remetente, a mensagem e os anexos que você fornecer. Usamos essas informações para responder e investigar o problema. O fornecimento é voluntário, mas sem detalhes suficientes talvez não consigamos responder ou resolver o problema. Evite enviar senhas ou informações sensíveis desnecessárias."
+        ],
+        "purposes": [
+          "Finalidades e bases legais",
+          "Para as informações sob nossa responsabilidade, utilizamos nosso legítimo interesse em responder ao suporte e solucionar problemas, respeitando seus direitos; obrigações legais para registros e solicitações de direitos; e consentimento quando exigido para publicidade ou armazenamento/acesso no dispositivo. O consentimento publicitário não é condição para jogar. Não usamos mensagens de suporte para marketing nem decisões exclusivamente automatizadas que produzam efeitos jurídicos ou semelhantes significativos. Outros usos exigem base legal adequada e aviso atualizado."
+        ],
+        "sharing": [
+          "Destinatários e tratamento internacional",
+          "O Google trata informações publicitárias e de consentimento; os parceiros publicitários eventualmente utilizados são identificados nos controles aplicáveis. Nosso provedor de email processa as mensagens de suporte. Informações também podem ser divulgadas por exigência legal ou necessidade relacionada a reivindicações jurídicas. Não publicamos mensagens de suporte ou recordes.\n\nOs fornecedores podem tratar informações fora da França ou do seu país, inclusive nos Estados Unidos. Os links abaixo apresentam as informações do Google sobre privacidade e transferências. Quando aplicável, transferências internacionais exigem mecanismo autorizado, como decisão de adequação pertinente ou garantias contratuais, além de informações ou consentimentos locais adicionais exigidos. Entre em contato para conhecer os destinatários, destinos e garantias relacionados à sua solicitação e como obter cópias disponíveis."
+        ],
+        "retention": [
+          "Prazos de retenção",
+          "A correspondência comum de suporte é mantida por até 12 meses após a resolução do problema e depois excluída. Registros específicos podem ser mantidos por mais tempo quando necessário para obrigações legais ou reivindicações, com acesso restrito. Registros mínimos de solicitações de privacidade e respostas são mantidos por pelo menos 24 meses quando a legislação aplicável exige; isso não implica guardar automaticamente toda a conversa.\n\nAs pontuações locais permanecem até a remoção dos dados do aplicativo. A desinstalação remove os dados daquela instalação; backups da Apple podem restaurá-los. Dados publicitários e de consentimento têm prazos separados conforme fornecedores e finalidades; o prazo dos emails de suporte não se aplica a eles. Os backups dos fornecedores seguem seus cronogramas de exclusão. Desinstalar não apaga por si só informações já mantidas pelos fornecedores."
+        ],
+        "rights": [
+          "Como exercer seus direitos",
+          "Escreva para {{contact}} para solicitar acesso, correção, exclusão, cópia portável, restrição, oposição, retirada do consentimento, opções publicitárias ou apresentar reclamação. Os direitos dependem da legislação aplicável e podem ter exceções. Pedimos apenas informações proporcionais necessárias para verificar identidade e representação e respondemos no prazo aplicável. As solicitações normalmente são gratuitas; explicaremos exceções legais. Representantes autorizados podem atuar quando a lei permitir. Você pode recorrer de uma negativa quando existir esse direito. Não discriminamos pelo exercício de direitos protegidos. Ajudaremos a identificar o fornecedor responsável quando pertinente."
+        ],
+        "regional": [
+          "Informações regionais",
+          "EEE, Reino Unido e Suíça: os direitos aplicáveis incluem acesso, correção, eliminação, restrição, portabilidade, oposição e retirada do consentimento. Você pode reclamar à autoridade competente; na França, é a CNIL.\n\nEstados Unidos: quando leis estaduais se aplicarem a nós, pode haver direitos de conhecimento/acesso, correção, exclusão, portabilidade e recusa de venda, compartilhamento ou publicidade direcionada. Divulgações relacionadas a anúncios não personalizados ainda podem se enquadrar em definições reguladas. Use os controles ou escreva para nós; os direitos de representação e recurso se aplicam quando previstos em lei.\n\nCanadá e Brasil: os direitos aplicáveis podem incluir acesso, correção, exclusão, informações sobre compartilhamento, retirada do consentimento e, quando previsto, portabilidade ou revisão de decisões automatizadas. Você pode procurar a autoridade competente de proteção de dados.\n\nOutras localidades: os direitos locais e as proteções obrigatórias continuam disponíveis. Traduções não alteram direitos legais nem autorizam tratamento proibido pela legislação local."
+        ],
+        "children": [
+          "Crianças, alterações e contato",
+          "O ChromArcade destina-se ao público geral e não especificamente a crianças. Isso não afasta as proteções legais de menores. Se acreditar que informações de uma criança foram fornecidas a nós, entre em contato com {{contact}} para investigarmos e tratarmos a situação. Atualizamos esta política quando nossas práticas mudam e fornecemos aviso adicional ou solicitamos novo consentimento quando necessário. A data acima identifica esta versão."
+        ]
+      }
+    },
+    "ja": {
+      "language": "日本語",
+      "title": "ChromArcade プライバシーポリシー",
+      "updated": "最終更新日：2026年12月8日",
+      "contactLabel": "プライバシーおよびサポート窓口",
+      "linksLabel": "サービス提供者の情報およびフランスの監督機関",
+      "sections": {
+        "scope": [
+          "個人情報の取扱いについての責任者",
+          "ChromArcadeはフランスを拠点とする個人開発者{{operator}}が運営し、当方が取り扱う個人情報について責任を負います。本ポリシーはChromArcade、ColorFocus、ColorBlend、ColorSweep、ColorLink、ColorRiseおよびサポートのやり取りに適用されます。記載する取扱いは各言語で共通であり、現地法に基づく権利は引き続き適用されます。連絡先：{{contact}}。"
+        ],
+        "local": [
+          "端末内のゲームデータ",
+          "アカウントは不要で、ゲームは端末内で動作します。ColorFocusとColorBlendはアプリの端末内ストレージにハイスコアと記録を保存し、ColorSweepとColorLinkは進行中の対戦を端末のメモリ内に保持します。ColorLinkのコンピューター対戦相手も端末内で動作します。当方はスコアを受信するサーバーを運営していません。2人プレイは1台の端末を使用し、オンライン対戦やアカウント同期はありません。Appleの端末バックアップには設定に応じてアプリのローカルデータが含まれる場合があります。 ColorRiseも最高到達高度を端末内に保存します。"
+        ],
+        "ads": [
+          "広告と利用者の選択",
+          "広告が有効な場合、ウェルカム画面はGoogle AdMobとGoogle User Messaging Platformを使用し、適用されるプライバシー上の選択を提供します。広告リクエストは、興味・関心に基づくターゲティングを行わない非パーソナライズド広告を明示的に指定します。ただし、個人情報を一切取り扱わないという意味ではありません。SDKは、配信、表示頻度の制限、測定、不正防止のため、ネットワーク/IP情報、端末またはアプリの識別子、広告表示や操作、診断・パフォーマンス情報を取り扱います。IP情報からおおよその位置が分かる場合があります。具体的な取扱いは地域、許可設定および選択内容により異なります。\n\n当方はAppleのApp Tracking Transparencyの許可や、正確な位置、連絡先、写真、カメラ、マイクへのアクセスを求めません。非パーソナライズド広告でも、識別子や保存領域の利用に同意が必要な場合があります。適用される通知とプライバシー設定に基づいて広告をリクエストします。利用可能な場合はChromArcadeのホーム画面で「About」>「Privacy choices」を開いて同意を確認・撤回できます。広告を表示できなくてもゲームは利用できます。同意の撤回は、撤回前の適法な取扱いを無効にしません。"
+        ],
+        "support": [
+          "サポートに提供する情報",
+          "{{contact}}にメールを送ると、当方は送信元アドレス、本文および提供された添付ファイルを受け取ります。これらを回答と問題調査に使用します。情報提供は任意ですが、詳細が不十分な場合は回答や解決ができないことがあります。パスワードや不要な機微情報は送らないでください。"
+        ],
+        "purposes": [
+          "利用目的と法的根拠",
+          "当方の管理下にある情報については、利用者の権利に配慮したサポート回答・問題解決という正当な利益、必要な記録や権利行使の要請への対応に関する法的義務、および広告や端末内の保存・アクセスに必要な場合の同意を根拠とします。広告への同意をゲーム利用の条件にはしません。サポートのやり取りをマーケティングや、法的効果または同様に重大な効果をもたらす完全に自動化された意思決定には使用しません。追加の利用には適切な法的根拠と更新した通知が必要です。"
+        ],
+        "sharing": [
+          "情報の受領者と国外での取扱い",
+          "Googleは広告と同意に関する情報を取り扱い、利用される広告パートナーは適用されるプライバシー設定に表示されます。当方が利用するメールサービス事業者がサポートメールを処理します。法令上必要な場合や法的請求への対応に必要な場合にも情報を開示することがあります。サポートメールやゲーム記録を公開することはありません。\n\nサービス提供者は、米国を含むフランス国外または利用者の国外で情報を取り扱うことがあります。Googleのプライバシーと移転に関する情報は下記のリンクをご覧ください。適用法に応じ、国際移転には関連する十分性認定や契約上の保護措置など認められた仕組み、および追加の現地向け情報提供や同意が必要です。関連する受領者、移転先、保護措置、入手可能な資料の写しについてはお問い合わせください。"
+        ],
+        "retention": [
+          "保存期間",
+          "通常のサポートのやり取りは問題の解決後最長12か月間保存し、その後削除します。法的義務や請求への対応に必要な特定の記録は、アクセスを制限したうえで、より長く保存することがあります。適用法で必要な場合、プライバシーに関する要請と回答の最小限の記録を少なくとも24か月間保持しますが、メールのやり取り全体を自動的に保持する必要があるわけではありません。\n\n端末内のスコアはアプリデータを削除するまで保持されます。アンインストールすると当該インストールのデータは削除されますが、Appleのバックアップで復元される場合があります。広告・同意に関する記録の保存期間は提供者と目的に応じて別に決まり、サポートメールの保存期間は適用されません。提供者のバックアップは各社の削除スケジュールに従います。アンインストールだけでは、提供者が既に保有する情報は消去されません。"
+        ],
+        "rights": [
+          "権利行使の方法",
+          "開示・アクセス、訂正、削除、移転可能な写し、処理の制限、異議、同意の撤回、広告のオプトアウト、プライバシーの苦情については{{contact}}にご連絡ください。権利は適用法により異なり、例外が認められることがあります。当方は本人確認や代理権確認に必要な相当範囲の情報のみを求め、適用期限内に対応します。通常は無料ですが、法律上の例外がある場合は説明します。法律が認める場合は権限のある代理人が行使できます。不服申立ての権利がある場合は拒否に対して申立てができます。保護された権利の行使を理由に差別的取扱いはしません。必要に応じて責任を負う提供者の特定をお手伝いします。"
+        ],
+        "regional": [
+          "地域別の情報",
+          "EEA、英国、スイス：適用される権利にはアクセス、訂正、消去、制限、データポータビリティ、異議、同意撤回が含まれます。管轄の監督機関に苦情を申し立てることができ、フランスではCNILが該当します。\n\n米国：州法が当方に適用される場合、取扱いを知る権利・アクセス、訂正、削除、ポータビリティ、販売・共有・ターゲット広告の拒否などが認められることがあります。非パーソナライズド広告に伴う開示も規制上の定義に該当する場合があります。設定またはメールをご利用ください。代理人や不服申立ての権利は法律に定める場合に適用されます。\n\nカナダ、ブラジル：アクセス、訂正、削除、共有に関する情報、同意撤回、および法律に定める場合はポータビリティや自動化された意思決定の再審査などが認められます。管轄のプライバシー当局に連絡できます。\n\nその他の地域：現地の権利と義務的な保護は引き続き適用されます。翻訳は法定の権利を変更せず、現地で禁止される取扱いを認めるものでもありません。"
+        ],
+        "children": [
+          "未成年者、変更および連絡先",
+          "ChromArcadeは一般向けであり、特に子どもを対象としたものではありません。この説明によって未成年者の法的保護がなくなることはありません。子どもの個人情報が当方に提供されたと思われる場合は、調査・対応のため{{contact}}にご連絡ください。取扱いが変わる場合は本ポリシーを更新し、必要に応じて追加の通知や新たな同意を求めます。冒頭の日付が本版を示します。"
+        ]
+      }
+    },
+    "ko": {
+      "language": "한국어",
+      "title": "ChromArcade 개인정보 처리방침",
+      "updated": "최종 업데이트: 2026년 12월 8일",
+      "contactLabel": "개인정보 및 지원 문의",
+      "linksLabel": "서비스 제공업체 정보 및 프랑스 감독기관",
+      "sections": {
+        "scope": [
+          "개인정보 처리 책임자",
+          "ChromArcade는 프랑스에 소재한 개인 개발자 {{operator}}가 운영하며, 당사가 처리하는 개인정보에 대한 책임을 집니다. 본 방침은 ChromArcade, ColorFocus, ColorBlend, ColorSweep, ColorLink, ColorRise 및 지원 관련 연락에 적용됩니다. 모든 언어 버전은 동일한 처리 관행을 설명하며, 현지 법률상 권리는 계속 적용됩니다. 연락처: {{contact}}."
+        ],
+        "local": [
+          "기기에 저장되는 게임 데이터",
+          "계정이 필요하지 않으며 게임은 기기에서 실행됩니다. ColorFocus과 ColorBlend는 앱의 기기 저장공간에 최고 점수와 기록을 저장하고, ColorSweep와 ColorLink는 진행 중인 게임을 기기 메모리에 보관하며, ColorLink의 컴퓨터 상대도 기기 내에서 실행됩니다. 당사는 점수를 수신하는 서버를 운영하지 않습니다. 2인 플레이는 하나의 기기를 사용하며 온라인 멀티플레이나 계정 동기화는 없습니다. 설정에 따라 Apple 기기 백업에 로컬 앱 데이터가 포함될 수 있습니다. ColorRise도 최고 도달 높이를 기기에 로컬로 저장합니다."
+        ],
+        "ads": [
+          "광고 및 이용자의 선택",
+          "광고가 활성화되면 시작 화면은 Google AdMob과 Google User Messaging Platform을 사용하여 적용되는 개인정보 선택 기능을 제공합니다. 광고 요청에는 관심사 기반 타기팅을 사용하지 않는 비개인 맞춤 광고를 명시합니다. 이는 개인정보가 전혀 처리되지 않는다는 뜻은 아닙니다. SDK는 광고 제공, 노출 빈도 제한, 측정 및 부정행위 방지를 위해 네트워크/IP 정보, 기기 또는 앱 식별자, 광고 노출 및 상호작용, 진단·성능 정보를 처리합니다. IP 정보로 대략적인 위치를 알 수 있습니다. 구체적인 처리는 지역, 권한 및 이용자의 선택에 따라 달라집니다.\n\n당사는 Apple의 App Tracking Transparency 권한이나 정확한 위치, 연락처, 사진, 카메라, 마이크 접근을 요청하지 않습니다. 비개인 맞춤 광고도 식별자 또는 저장공간 사용에 대한 동의가 필요할 수 있습니다. 적용되는 개인정보 고지와 설정에 따라 광고를 요청합니다. 제공되는 경우 ChromArcade 홈 화면에서 “About” > “Privacy choices”를 열어 동의를 확인하거나 철회할 수 있습니다. 광고가 표시되지 않아도 게임은 이용할 수 있으며, 철회는 이전의 적법한 처리에 영향을 주지 않습니다."
+        ],
+        "support": [
+          "지원 정보",
+          "{{contact}}로 이메일을 보내면 발신자 주소, 메시지 및 제공한 첨부파일을 받습니다. 이 정보는 답변과 문제 조사에 사용합니다. 정보 제공은 자발적이지만 세부 정보가 부족하면 답변하거나 문제를 해결하지 못할 수 있습니다. 비밀번호나 불필요한 민감정보는 보내지 마세요."
+        ],
+        "purposes": [
+          "처리 목적과 법적 근거",
+          "당사가 책임지는 정보에 대해서는 이용자의 권리를 고려한 지원 응답 및 문제 해결의 정당한 이익, 필수 기록 및 권리 행사 요청과 관련된 법적 의무, 그리고 광고나 기기 저장·접근에 필요한 경우의 동의를 근거로 합니다. 광고 동의를 게임 이용 조건으로 삼지 않습니다. 지원 연락을 마케팅이나 법적 효과 또는 이와 유사하게 중대한 효과를 가져오는 전적으로 자동화된 의사결정에 사용하지 않습니다. 추가 용도에는 적절한 법적 근거와 갱신된 고지가 필요합니다."
+        ],
+        "sharing": [
+          "수령자와 국외 처리",
+          "Google은 광고 및 동의 정보를 처리하며, 사용되는 광고 파트너는 적용되는 개인정보 설정에 표시됩니다. 당사가 이용하는 이메일 서비스 제공업체가 지원 이메일을 처리합니다. 법적 의무나 법적 청구에 필요한 경우에도 정보를 공개할 수 있습니다. 지원 메시지나 게임 기록을 공개 게시하지 않습니다.\n\n제공업체는 미국을 포함하여 프랑스 또는 이용자의 국가 밖에서 정보를 처리할 수 있습니다. Google의 개인정보 및 이전 관련 정보는 아래 링크에 있습니다. 적용 법률에 따라 국제 이전에는 관련 적정성 결정이나 계약상 보호조치 등 허용되는 근거와 추가 현지 고지 또는 동의가 필요합니다. 요청과 관련된 수령자, 이전 국가, 보호조치 및 입수 가능한 사본을 얻는 방법은 당사에 문의해 주세요."
+        ],
+        "retention": [
+          "보유 기간",
+          "일반 지원 연락은 문제가 해결된 후 최대 12개월 동안 보관한 뒤 삭제합니다. 법적 의무나 청구 대응에 필요한 특정 기록은 접근을 제한하여 더 오래 보관할 수 있습니다. 적용 법률이 요구하는 경우 개인정보 요청 및 응답의 최소 기록을 최소 24개월 동안 보관하며, 이메일 대화 전체를 자동으로 보관해야 한다는 뜻은 아닙니다.\n\n로컬 점수는 앱 데이터를 삭제할 때까지 유지됩니다. 앱을 제거하면 해당 설치의 데이터가 삭제되지만 Apple 백업에서 복원될 수 있습니다. 광고·동의 기록에는 제공업체와 목적에 따른 별도 보유 기간이 적용되며 지원 이메일의 기간은 적용되지 않습니다. 제공업체 백업은 해당 삭제 일정에 따릅니다. 앱 제거만으로 제공업체가 이미 보유한 정보가 삭제되지는 않습니다."
+        ],
+        "rights": [
+          "권리 행사 방법",
+          "열람·접근, 정정, 삭제, 이동 가능한 사본, 처리 제한, 이의 제기, 동의 철회, 광고 거부 또는 개인정보 불만은 {{contact}}로 문의하세요. 권리는 적용 법률에 따라 달라지며 예외가 있을 수 있습니다. 신원 및 대리 권한을 확인하는 데 필요한 적정한 정보만 요청하고 적용 기한 내에 답변합니다. 요청은 일반적으로 무료이며 법적 예외가 있으면 설명합니다. 법이 허용하면 적법한 대리인이 행사할 수 있습니다. 이의 신청권이 있는 경우 거부 결정에 이의를 제기할 수 있습니다. 보호되는 권리를 행사했다는 이유로 차별하지 않습니다. 필요한 경우 책임 있는 제공업체 확인을 돕습니다."
+        ],
+        "regional": [
+          "지역별 안내",
+          "EEA, 영국 및 스위스: 적용되는 권리에는 접근, 정정, 삭제, 제한, 이동, 이의 제기 및 동의 철회가 포함됩니다. 관할 감독기관에 불만을 제기할 수 있으며 프랑스에서는 CNIL이 해당합니다.\n\n미국: 주 개인정보 법률이 당사에 적용되는 경우 알 권리·접근, 정정, 삭제, 이동 및 판매·공유·맞춤형 광고 거부 등의 권리가 있을 수 있습니다. 비개인 맞춤 광고 관련 공개도 규제상 정의에 해당할 수 있습니다. 개인정보 설정 또는 이메일을 이용하세요. 대리인 및 이의 신청권은 법에 규정된 경우 적용됩니다.\n\n캐나다 및 브라질: 접근, 정정, 삭제, 공유 정보, 동의 철회와 법이 정하는 경우 이동 또는 자동화된 결정 검토 등의 권리가 있을 수 있습니다. 관할 개인정보 기관에 문의할 수 있습니다.\n\n그 밖의 지역: 현지 권리와 의무적 보호는 계속 적용됩니다. 번역은 법적 권리를 변경하거나 현지에서 금지된 처리를 허용하지 않습니다."
+        ],
+        "children": [
+          "미성년자, 변경 및 연락",
+          "ChromArcade는 일반 대중을 대상으로 하며 특별히 아동을 대상으로 하지 않습니다. 이 설명으로 미성년자의 법적 보호가 없어지는 것은 아닙니다. 아동의 개인정보가 당사에 제공되었다고 생각되면 조사와 조치를 위해 {{contact}}로 연락하세요. 관행이 바뀌면 본 방침을 갱신하고 필요한 경우 추가 고지 또는 새로운 동의를 받습니다. 위 날짜는 이 버전을 식별합니다."
+        ]
+      }
+    },
+    "zh-Hans": {
+      "language": "简体中文",
+      "title": "ChromArcade 隐私政策",
+      "updated": "最后更新：2026年12月8日",
+      "contactLabel": "隐私与支持联系邮箱",
+      "linksLabel": "服务提供商信息及法国监管机构",
+      "sections": {
+        "scope": [
+          "个人信息处理责任方",
+          "ChromArcade 由位于法国的独立开发者 {{operator}} 运营，并对我们处理的个人信息负责。本政策适用于 ChromArcade、ColorFocus、ColorBlend、ColorSweep、ColorLink、ColorRise 及支持沟通。各语言版本描述相同的处理做法；当地法律规定的权利仍然适用。联系邮箱：{{contact}}。"
+        ],
+        "local": [
+          "设备中的游戏数据",
+          "无需注册账户。游戏在设备本地运行。ColorFocus 和 ColorBlend 将最高分及纪录存储在应用的设备存储空间中；ColorSweep 和 ColorLink 将当前对局保留在设备内存中；ColorLink 的电脑对手也在设备本地运行。我们不运营接收游戏分数的服务器。双人模式使用同一台设备，不提供在线多人游戏或账户同步。Apple 设备备份可能根据您的设置包含本地应用数据。 ColorRise 还会在您的设备上本地保存最高到达高度。"
+        ],
+        "ads": [
+          "广告及您的选择",
+          "广告启用时，欢迎屏幕使用 Google AdMob 和 Google User Messaging Platform 提供适用的隐私选择。我们的广告请求明确指定非个性化广告，不基于兴趣进行定向投放。这并不代表不处理个人信息：SDK 会处理网络/IP 信息、设备或应用标识符、广告展示与互动、诊断及性能信息，用于投放、频次限制、衡量及防范欺诈。IP 信息可能反映大致位置。具体处理取决于您的地区、权限及选择。\n\n我们不请求 Apple 的 App Tracking Transparency 授权，也不请求访问精确位置、通讯录、照片、摄像头或麦克风。非个性化广告仍可能需要针对标识符或存储的同意。广告请求受适用的隐私提示及设置约束。若提供此选项，您可从 ChromArcade 主屏幕打开“About”>“Privacy choices”查看或撤回同意。即使无法展示广告，游戏仍可使用；撤回不会使此前合法的处理失效。"
+        ],
+        "support": [
+          "支持信息",
+          "您向 {{contact}} 发送邮件时，我们会收到发件地址、邮件内容及您提供的附件，并用于回复和调查问题。提供信息是自愿的，但缺少必要细节可能使我们无法回复或解决问题。请勿发送密码或不必要的敏感信息。"
+        ],
+        "purposes": [
+          "目的与法律依据",
+          "对于由我们负责的信息，我们依据在尊重您权利的前提下回复支持请求、排查问题的正当利益，以及保留必要记录和处理权利请求的法律义务，并在广告或设备存储、访问需要时取得同意。广告同意不是玩游戏的条件。我们不将支持通信用于营销，也不用于仅由自动化方式作出、产生法律效果或类似重大影响的决定。额外用途需要适当的法律依据和更新后的告知。"
+        ],
+        "sharing": [
+          "接收方与国际处理",
+          "Google 处理广告及同意信息；如使用广告合作伙伴，会在适用的隐私设置中列明。我们的电子邮件服务提供商处理支持邮件。在法律要求或必要法律请求的情况下，也可能披露信息。我们不会公开您的支持邮件或游戏纪录。\n\n提供商可能在法国或您所在国家之外处理信息，包括美国。下方链接提供 Google 的隐私和跨境传输说明。适用法律可能要求国际传输采用获准机制，例如相关充分性决定或合同保障，并履行额外当地告知或同意要求。如需了解与您的请求相关的接收方、目的地、保障措施以及如何获取可提供的副本，请联系我们。"
+        ],
+        "retention": [
+          "保留期限",
+          "普通支持通信在问题解决后最多保留 12 个月，然后删除。出于必要法律义务或法律争议，特定记录可在限制访问的情况下保留更长时间。适用法律要求时，隐私请求及答复的最少记录至少保留 24 个月；这并不自动要求保留整个邮件对话。\n\n本地分数保留至应用数据被移除。卸载会删除该次安装的数据，但 Apple 备份可能恢复这些数据。广告和同意记录具有按提供商及用途确定的单独保留期限，不适用支持邮件的期限。提供商备份遵循其删除时间表。卸载本身不会删除提供商已持有的信息。"
+        ],
+        "rights": [
+          "如何行使权利",
+          "您可通过 {{contact}} 请求访问、更正、删除、可携带副本、限制、反对、撤回同意、广告退出或提出隐私投诉。权利取决于适用法律，且可能有例外。我们只会要求为核实身份及代理权限所需且适度的信息，并在适用期限内答复。请求通常免费；如有法定例外会作说明。法律允许时，授权代理人可代为行使权利；如享有申诉权，可对拒绝决定提出申诉。我们不会因您行使受保护权利而歧视您，并会在必要时协助识别负责的提供商。"
+        ],
+        "regional": [
+          "地区信息",
+          "欧洲经济区、英国及瑞士：适用权利包括访问、更正、删除、限制、数据可携带、反对及撤回同意。您可向主管机构投诉；法国主管机构为 CNIL。\n\n美国：若州隐私法律适用于我们，权利可能包括知情/访问、更正、删除、可携带及拒绝出售、共享或定向广告。非个性化广告相关披露仍可能属于受监管定义。请使用隐私设置或发送邮件；授权代理和申诉权在法律规定时适用。\n\n加拿大及巴西：适用权利可能包括访问、更正、删除、了解共享、撤回同意，以及法律规定的数据可携带或自动化决定复核。您可联系主管隐私机构。\n\n其他地区：当地权利及强制保护仍然适用。翻译不改变您的法定权利，也不授权当地法律禁止的处理。"
+        ],
+        "children": [
+          "未成年人、变更与联系",
+          "ChromArcade 面向一般公众，并非专门针对儿童。这一说明不免除对未成年人的法定保护。如果您认为有儿童的个人信息被提供给我们，请联系 {{contact}}，以便我们调查和处理。我们会在做法改变时更新本政策，并在必要时作出额外通知或重新征求同意。上方日期标识本版本。"
+        ]
+      }
+    },
+    "zh-Hant": {
+      "language": "繁體中文",
+      "title": "ChromArcade 隱私權政策",
+      "updated": "最後更新：2026年12月8日",
+      "contactLabel": "隱私權與支援聯絡信箱",
+      "linksLabel": "服務提供者資訊及法國監管機關",
+      "sections": {
+        "scope": [
+          "個人資料處理責任方",
+          "ChromArcade 由設於法國的獨立開發者 {{operator}} 營運，並對我們處理的個人資料負責。本政策適用於 ChromArcade、ColorFocus、ColorBlend、ColorSweep、ColorLink、ColorRise 及支援通訊。各語言版本描述相同做法；當地法律規定的權利仍然適用。聯絡信箱：{{contact}}。"
+        ],
+        "local": [
+          "裝置中的遊戲資料",
+          "不需要註冊帳號。遊戲在裝置本機執行。ColorFocus 和 ColorBlend 將最高分及紀錄儲存在 App 的裝置儲存空間中；ColorSweep 和 ColorLink 將當前對局保留在裝置記憶體中；ColorLink 的電腦對手也在裝置本機執行。我們不營運接收遊戲分數的伺服器。雙人模式使用同一台裝置，不提供線上多人遊戲或帳號同步。Apple 裝置備份可能依您的設定包含本機 App 資料。 ColorRise 也會在您的裝置上本機儲存最高到達高度。"
+        ],
+        "ads": [
+          "廣告及您的選擇",
+          "廣告啟用時，歡迎畫面使用 Google AdMob 和 Google User Messaging Platform 提供適用的隱私權選擇。我們的廣告請求明確指定非個人化廣告，不依興趣進行定向投放。這不代表不處理個人資料：SDK 會處理網路/IP 資訊、裝置或 App 識別碼、廣告曝光與互動、診斷及效能資訊，用於投放、頻率限制、成效衡量及防範詐欺。IP 資訊可能反映大致位置。實際處理取決於地區、權限及您的選擇。\n\n我們不要求 Apple 的 App Tracking Transparency 授權，也不要求存取精確位置、聯絡人、照片、相機或麥克風。非個人化廣告仍可能需要識別碼或儲存空間使用的同意。適用的隱私權告知及設定規範廣告請求。若提供此選項，您可從 ChromArcade 主畫面開啟「About」>「Privacy choices」查看或撤回同意。即使無法顯示廣告，遊戲仍可使用；撤回不影響此前合法的處理。"
+        ],
+        "support": [
+          "支援資訊",
+          "您寄信至 {{contact}} 時，我們會收到寄件地址、訊息及您提供的附件，用於回覆及調查問題。提供資料是自願的，但資訊不足可能使我們無法回覆或解決問題。請勿寄送密碼或不必要的敏感資料。"
+        ],
+        "purposes": [
+          "目的與法律依據",
+          "對我們負責的資訊，我們依據在尊重您權利的前提下回覆支援請求及排除問題的正當利益、保存必要紀錄與處理權利請求的法定義務，以及廣告或裝置儲存、存取所需的同意。廣告同意不是玩遊戲的條件。我們不將支援通訊用於行銷，也不用於僅由自動化方式作出、產生法律效果或類似重大影響的決定。其他用途需要適當法律依據及更新後的告知。"
+        ],
+        "sharing": [
+          "接收者與國際處理",
+          "Google 處理廣告與同意資訊；若使用廣告合作夥伴，會於適用的隱私權設定中列明。我們的電子郵件服務供應商處理支援郵件。法律要求或必要法律請求也可能需要揭露資訊。我們不公開您的支援訊息或遊戲紀錄。\n\n提供者可能在法國或您所在國家以外處理資訊，包括美國。下方連結提供 Google 的隱私權及跨境傳輸說明。依適用法律，國際傳輸可能需要獲准的機制，例如相關適足性決定或契約保障，以及額外當地告知或同意。如需了解與您的請求相關的接收者、目的地、保障措施及如何取得可提供的副本，請聯絡我們。"
+        ],
+        "retention": [
+          "保存期間",
+          "一般支援通訊在問題解決後最多保存 12 個月，之後刪除。特定紀錄如因法律義務或法律爭議所必要，可在限制存取下保存更久。適用法律要求時，隱私權請求及答覆的最少紀錄至少保存 24 個月；這不會自動要求保存整段郵件對話。\n\n本機分數會保留至 App 資料被移除。移除 App 會刪除該次安裝的資料，但 Apple 備份可能還原資料。廣告及同意紀錄依提供者與目的有各自的保存期間，不適用支援郵件期間。提供者備份遵循各自的刪除時程。移除 App 本身不會刪除提供者已持有的資訊。"
+        ],
+        "rights": [
+          "如何行使權利",
+          "請透過 {{contact}} 請求存取、更正、刪除、可攜副本、限制、異議、撤回同意、退出廣告或提出隱私權申訴。權利依適用法律而定，且可能有例外。我們僅要求核實身分及代理權所需且相稱的資訊，並於適用期限內回覆。請求通常免費；如有法定例外會說明。法律允許時，授權代理人可代為行使權利；若享有申覆權，可對拒絕決定申覆。我們不因您行使受保護權利而歧視您，並會在適當情況下協助確認負責的提供者。"
+        ],
+        "regional": [
+          "地區資訊",
+          "歐洲經濟區、英國與瑞士：適用權利包括存取、更正、刪除、限制、資料可攜、異議與撤回同意。您可向主管機關申訴；法國主管機關為 CNIL。\n\n美國：當州隱私法適用於我們時，權利可能包括知情/存取、更正、刪除、可攜及拒絕出售、分享或定向廣告。非個人化廣告相關揭露仍可能符合受規範的定義。請使用隱私權設定或寄信；代理與申覆權在法律規定時適用。\n\n加拿大及巴西：適用權利可能包括存取、更正、刪除、共享資訊、撤回同意，以及法律規定的資料可攜或自動化決定複查。您可聯絡主管隱私權機關。\n\n其他地區：當地權利及強制保護仍然適用。翻譯不改變您的法定權利，也不授權當地法律禁止的處理。"
+        ],
+        "children": [
+          "未成年人、變更與聯絡",
+          "ChromArcade 面向一般大眾，並非專門針對兒童。這項說明不免除對未成年人的法定保護。若您認為兒童的個人資料已提供給我們，請聯絡 {{contact}}，以便我們調查並處理。我們會在做法改變時更新本政策，並於必要時另行通知或取得新的同意。上方日期標示本版本。"
+        ]
+      }
+    }
+  }
+}
